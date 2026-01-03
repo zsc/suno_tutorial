@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第 14 章：Suno 入门协作（从提示词到可控产出）</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">歌曲创作全流程中文教程（作词·作曲·后期·Suno 协作版）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 1 章：歌曲创作地图与产出策略</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 3 章：歌词基础（可唱、可记、可复述）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 4 章：歌词进阶（修辞、隐喻、结构设计）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 5 章：旋律创作（从动机到可传唱旋律线）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 6 章：和声与和弦进行（流行可用、易写易改）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 7 章：曲式与结构（让作品成立的骨架）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 8 章：节奏与 Groove（让歌动起来）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 9 章：编曲与配器（层次、空间、情绪推进）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 10 章：Demo 制作与 DAW 工作流 (把想法变成可听)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 11 章：人声、写唱与录音（把歌词变成“唱出来的意思”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 12 章：混音基础（让所有东西各就各位）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 13 章：母带与交付（响度、格式、上线准备）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 14 章：Suno 入门协作（从提示词到可控产出）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 15 章：Suno 高级玩法（结构化歌词、风格融合与工程化）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 16 章：版权、署名与职业化（把作品变成资产）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="14-suno">第 14 章：Suno 入门协作（从提示词到可控产出）</h1>
+<blockquote>
+<p><strong>前置阅读</strong>：</p>
+<ul>
+<li><a href="chapter1.html">第 1 章</a>（了解 AI 在创作流中的定位：它是乐手，你是制作人）</li>
+<li><a href="chapter7.html">第 7 章</a>（了解歌曲结构：Verse/Chorus 的能量关系）</li>
+</ul>
+<p><strong>本章目标</strong>：
+拒绝“抽卡式”创作。掌握 Suno 的<strong>提示词工程（Prompt Engineering）</strong>逻辑，学会利用<strong>元标签（Meta Tags）</strong>指挥歌曲结构，并建立一套标准化的“生成—筛选—迭代”工作流。</p>
+</blockquote>
+<hr />
+<h2 id="1">1. 开篇：从“许愿池”到“盲人乐手”</h2>
+<p>大多数新手使用 Suno 的方式是“许愿池模式”：输入“一首关于失恋的好听的歌”，点击生成，像买彩票一样等待奇迹。这种式产出的作品，随机性大于艺术性，且极难修改。</p>
+<p>我们要切换到 <strong>“盲人乐手模式”</strong>。
+想象坐在你面前的是一位精通所有乐器、拥有无限创意，但<strong>看不见你也听不见你说话</strong>的乐手（AI）。它只能通过你递给它的<strong>小纸条（提示词与歌词）</strong>来演奏。</p>
+<ul>
+<li>如果你只写“悲伤”，它可能会演奏送葬曲，也可能演奏失恋情歌。</li>
+<li>如果你写“B 小调，90 BPM，大提琴独奏开头，进副歌时加入失真吉他”，它就能精准执行你的意图。</li>
+</ul>
+<p>本章不教你如何“碰运气”，而是教你如何用<strong>精确的语言</strong>和<strong>结构化指令</strong>来控制这位天才乐手。</p>
+<hr />
+<h2 id="2">2. 核心论述：提示词工程体系</h2>
+<p>在 <code>Custom Mode</code>（自定义模式）中，你拥有两个控制台：<strong>Style Prompt（风格提示词）</strong> 和 <strong>Lyrics（歌词/结构指令）</strong>。</p>
+<h3 id="21-the-prompt-formula">2.1 风格提示词公式 (The Prompt Formula)</h3>
+<p>虽然 Suno 的底层是黑盒，但通过大量测试，我们总结出了一个高成功率的通用公式。请按以下顺序排列关键词，<strong>越靠前的词权重越高</strong>。</p>
+<p><strong>公式</strong>：
+<code>[核心流派] + [流派子风格] + [核心乐器] + [情绪/氛围] + [人声描述] + [制作/年代特征]</code></p>
+<p><strong>ASCII 图解：提示词的层级</strong></p>
+<div class="codehilite"><pre><span></span><code>+---------------------------------------------------------------+
+|                    Suno Prompt 构造层级                         |
++---------------------------------------------------------------+
+| Level 1: 地基 (必须)  | Pop, Rock, Jazz, Hip-hop, EDM         |
+
+| Level 1: 地基 (必须)  | Pop, Rock, Jazz, Hip-hop, EDM         |
+|----------------------|---------------------------------------|
+| Level 2: 细化 (风格)  | City Pop, Nu-Metal, Deep House        |
+|----------------------|---------------------------------------|
+| Level 3: 配器 (听感)  | Acoustic Guitar, Synthesizer, Strings |
+|----------------------|---------------------------------------|
+| Level 4: 情绪 (渲染)  | Melancholic, Uplifting, Aggressive    |
+|----------------------|---------------------------------------|
+| Level 5: 人声 (音色)  | Female, Male, Choppy, Ethereal        |
+|----------------------|---------------------------------------|
+| Level 6: 修饰 (质感)  | Lo-fi, Wide Reverb, 80s, Fast Tempo   |
+
++---------------------------------------------------------------+
+</code></pre></div>
+
+<h4 id="cheat-sheet">💡 提示词词库 (Cheat Sheet)</h4>
+<p>不要只用 <code>Good</code> 或 <code>Sad</code>。使用以下词汇能显著提升质感：</p>
+<p>| 维度 | 常用高质感关键词 (推荐英文输入) |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">维度</th>
+<th style="text-align: left;">常用高质感关键词 (推荐英文输入)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>流派细分</strong></td>
+<td style="text-align: left;"><strong>流行</strong>: Dream Pop, Synth-pop, Bedroom Pop, Art Pop<br><strong>摇滚</strong>: Math Rock, Shoegaze, Post-Punk, Pop Punk<br><strong>电子</strong>: Synthwave, Liquid DnB, Chillhop, Future Bass<br><strong>氛围</strong>: Cinematic, Ambient, Ethereal</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>人声描述</strong></td>
+<td style="text-align: left;"><strong>女声</strong>: Ethereal (空灵), Breath (气声), Belting (高音实唱), Whisper (耳语)<br><strong>男声</strong>: Gravelly (沙哑), Baritone (男中音), Falsetto (假声)<br><strong>风格</strong>: Auto-tune, Choral (合唱), Spoken Word (念白)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>乐器指定</strong></td>
+<td style="text-align: left;">808 Bass, Funky Guitar, Grand Piano, Saxophone, Orchestra, Arpeggiator (琶音器)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>制作质感</strong></td>
+<td style="text-align: left;">Lo-fi, Vintage, High Fidelity, Wide Stereo, Minimalistic (极简), Wall of Sound (声墙)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22-meta-tags">2.2 结构控制：元标签 (Meta Tags)</h3>
+<p>在歌词框中，<code>[]</code> 中的内容不会被唱出来，而是作为<strong>指令</strong>发送给 AI。这是控制歌曲起伏的关键。</p>
+<h4 id="_1">常用结构标签</h4>
+<ul>
+<li><strong>[Intro]</strong>：前奏。通常为纯音乐，设定基调。<ul>
+<li><em>技巧</em>：可加描述，如 <code>[Intro: Piano Solo]</code>。</li>
+</ul>
+</li>
+<li><strong>[Verse]</strong>：主歌。叙事，低能量，乐器较少。</li>
+<li><strong>[Pre-Chorus]</strong>：预副歌。能量爬升，制造期待。</li>
+<li><strong>[Chorus]</strong>：副歌。全曲最高能量，记忆点（Hook），乐器全开。</li>
+<li><strong>[Bridge]</strong>：桥段。打破重复，通常在第二次副歌后，旋律或和声会有大转折。</li>
+<li><strong>[Interlude] / [Instrumental Break]</strong>：间奏。</li>
+<li><strong>[Outro]</strong>：尾奏。淡出或收尾。</li>
+</ul>
+<h4 id="_2">动作与演奏标签</h4>
+<p>除了结构，你还可以指挥具体的演奏动作（注意：不保证 100% 成功，但概率很高）：</p>
+<ul>
+<li><strong>[Silence]</strong> / <strong>[Stop]</strong> / <strong>[Break]</strong>：突然的停顿（空拍）。</li>
+<li><strong>[Build-up]</strong> / <strong>[Risier]</strong>：电子乐中的爬升音效。</li>
+<li><strong>[Drop]</strong>：电子乐的高潮段落。</li>
+<li><strong>[Guitar Solo]</strong> / <strong>[Sax Solo]</strong>：指定乐器独奏。</li>
+<li><strong>[Ad-lib]</strong>：即兴哼唱。</li>
+</ul>
+<hr />
+<h3 id="23-formatting-is-rhythm">2.3 排版即节奏 (Formatting is Rhythm)</h3>
+<p>Suno 会根据你的<strong>歌词换行</strong>和<strong>段落</strong>来推断乐句的长度和呼吸。</p>
+<ul>
+<li><strong>紧凑排版 = 紧凑节奏</strong>：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>窗外的雨一直在下
+我的心也开始崩塌
+（AI处理：连续演唱，无间隙，类似 Rap 或快歌）
+</code></pre></div>
+
+<ul>
+<li><strong>稀疏排版 = 留白与拖长</strong>：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>窗外的雨
+一直在下
+
+我的心
+也开始崩塌
+（AI处理：每行之间会有呼吸，甚至拖长音，适合抒情歌）
+</code></pre></div>
+
+<p><strong>Rule of Thumb</strong>：如果你觉得 AI 唱得太赶（像在赶火车），请在歌词行之间加空行，或者使用 <code>(...)</code> 延长符号。</p>
+<hr />
+<h3 id="24">2.4 负面约束：如何说“不”</h3>
+<p>Suno V3/V3.5 目前没有“负面提示词输入框”（Negative Prompt）。你必须通过<strong>排他性描述</strong>来实现。</p>
+<ul>
+<li><strong>不想有鼓？</strong> -&gt; 不要写 <code>No Drums</code>（AI 听不懂 No），要写 <code>Ambient, Beatless, Drone, Atmospheric</code>。</li>
+<li><strong>不想有人声？</strong> -&gt; 选择 <code>Instrumental</code> 模式。</li>
+<li><strong>不想要太吵？</strong> -&gt; 写 <code>Minimalist, Acoustic, Unplugged, Soft</code>。</li>
+<li><strong>不想要现代感？</strong> -&gt; 写 <code>Vintage, 1970s, Analog recording</code>。</li>
+</ul>
+<hr />
+<h2 id="3">3. 本章小结</h2>
+<ol>
+<li><strong>公式化</strong>：始终遵循 <code>流派 + 乐器 + 情绪 + 质感</code> 的提示词顺序。</li>
+<li><strong>结构化</strong>：歌词框不仅是填词的地方，更是指挥棒。用 <code>[Verse]</code> 和 <code>[Chorus]</code> 告诉 AI 现在的能量层级。</li>
+<li><strong>排版学</strong>：歌词的视觉密度决定了听觉密度。分段要清晰，留白要故意。</li>
+<li><strong>词库积累</strong>：建立自己的“高频形容词库”（如 Ethereal, Groovy, Lo-fi），比每次拍脑门想词更有效。</li>
+</ol>
+<hr />
+<h2 id="4">4. 练习题</h2>
+<h3 id="_3">基础题（熟悉指令与反应）</h3>
+<p><strong>练习 1：能量阶梯</strong></p>
+<ul>
+<li><strong>目标</strong>：掌握 <code>[Verse]</code> 到 <code>[Chorus]</code> 的能量控制。</li>
+<li><strong>任务</strong>：<ol>
+<li>写一段简单的歌词（4句主歌+4句副歌）。</li>
+<li>提示词：<code>Pop Rock, Male Vocal</code>。</li>
+<li><strong>第一次生成</strong>：不加任何标签，直接贴歌词。</li>
+<li><strong>第二次生成</strong>：加上标准标签 <code>[Intro]</code>, <code>[Verse]</code>, <code>[Pre-Chorus]</code>, <code>[Chorus]</code>。</li>
+<li><strong>对比</strong>：听两者在“进副歌”那一瞬间的爆发力区别。</li>
+</ol>
+</li>
+<li><strong>提示</strong>：你会发现没加标签的版本，AI 经常“平铺直叙”；加了标签的版本，鼓点和动态会有明显变化。</li>
+</ul>
+<details>
+<summary>点击查看参考答案/现象解析</summary>
+<ul>
+<li><strong>无标签版</strong>：AI 可能会把副歌唱得像主歌，或者随机决定在哪里激昂，甚至可能在主歌还没结束就开始吼叫。</li>
+<li><strong>有标签版</strong>：Suno 倾向于在 <code>[Chorus]</code> 标签处增加乐器密度（如加入镲片、加重 Bass）、提升音高或改变旋跨度。这是“结构化输入”的胜利。</li>
+</ul>
+</details>
+<p><strong>练习 2：风格大挪移 (Genre Swap)</strong></p>
+<ul>
+<li><strong>目标</strong>：理解 Style Prompt 对旋律和咬字的影响。</li>
+<li><strong>任务</strong>：使用同一段中文古风歌词（如“明月几时有”），生成两个极端版本：<ol>
+<li><strong>版本 A</strong>：<code>Traditional Chinese Instrument, Guzheng, Flute, Slow</code>（传统古风）。</li>
+<li><strong>版本 B</strong>：<code>Cyberpunk, Industrial Techno, Distortion, Aggressive</code>（赛博朋克工业风）。</li>
+</ol>
+</li>
+<li><strong>提示</strong>：观察 AI 在不同风格下对中文“字正腔圆”的处理程度。</li>
+</ul>
+<details>
+<summary>点击查看参考答案/现象解析</summary>
+<ul>
+<li><strong>版本 A</strong>：咬字通常清晰、拖长音多，配器有留白。</li>
+<li><strong>版本 B</strong>：人声可能会被做成类似“喊麦”或失真处理，咬字可能会变得短促、机械化，以适应高 BPM 的电子鼓点。这证明了 Prompt 不仅改变伴奏，也改变人声的“乐器属性”。</li>
+</ul>
+</details>
+<p><strong>练习 3：强制 Solo</strong></p>
+<ul>
+<li><strong>目标</strong>：试 <code>[Instrumental Solo]</code> 标签的有效性。</li>
+<li><strong>任务</strong>：在副歌结束后，插入一个 <code>[Guitar Solo]</code> 或 <code>[Violin Solo]</code>，时长约 4-8 小节，然后再接一段 <code>[Outro]</code>。</li>
+<li><strong>提示</strong>：如果 AI 直接跳过了 Solo，试着在标签里加点“佐证”，例如在歌词框写 <code>(Guitar melody plays...)</code>。</li>
+</ul>
+<hr />
+<h3 id="_4">挑战题（进阶控制）</h3>
+<p><strong>练习 4：双人对话剧场</strong></p>
+<ul>
+<li><strong>目标</strong>：利用标签模拟男女对唱或双人对话。</li>
+<li><strong>任务</strong>：创作一段对话式歌词。<ul>
+<li>使用 <code>[Male Verse]</code> 和 <code>[Female Verse]</code>（注：Suno 不一定 100% 遵守，但有大概率成功）。</li>
+<li>或者尝试用 <code>[Verse 1]</code> 和 <code>[Rap Verse]</code> 来区分两种不同的人声质感。</li>
+</ul>
+</li>
+<li><strong>挑战</strong>：尽量让两个声音听起来像是在同一首歌里，而不是两首歌拼接的。</li>
+</ul>
+<details>
+<summary>点击查看提示/技巧</summary>
+<ul>
+<li><strong>技巧</strong>：在 Style Prompt 里明确写出 <code>Duet</code> (二重唱) 或 <code>Male and Female Vocals</code>。</li>
+<li><strong>排版技巧</strong>：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>[Verse 1: Male]
+你好吗
+我很好
+
+[Verse 2: Female]
+真的吗
+我不信
+</code></pre></div>
+
+<ul>
+<li><strong>Gotcha</strong>：有时候 AI 会精神分裂，男声唱女词。多试几次（Reroll）是常态。</li>
+</ul>
+</details>
+<p><strong>练习 5：无中生有的“空气乐器”</strong></p>
+<ul>
+<li><strong>目标</strong>：通过提示词创造一种听起来像真实乐器但其实是合成的声音。</li>
+<li><strong>任务</strong>：描述一种矛盾的声音，例如“悲伤的 8-bit 游戏机”或“用大提琴演奏的电音”。</li>
+<li><strong>Prompt 建议</strong>：<code>Melancholic Chiptune, Slow, Emotional, 8-bit, Cinematic</code>。</li>
+<li><strong>思考</strong>：AI 是如何理解这些矛盾指令的？它是把 8-bit 变慢了，还是把旋律写悲伤了？</li>
+</ul>
+<p><strong>练习 6：逆向工程 (Reverse Engineering)</strong></p>
+<ul>
+<li><strong>目标</strong>：训练听感分析能力。</li>
+<li><strong>任务</strong>：<ol>
+<li>去流媒体听一首你喜欢的冷门歌曲（比如一首 Post-Rock 或 Funk 歌曲）。</li>
+<li><strong>不使用</strong>“像 XXX 的歌”这种描述。</li>
+<li>仅通过听觉分析，写出一能让 Suno 生成类似氛围的 Prompt。</li>
+<li>生成并对比：缺了什么？是鼓不够重？还是空间感（Reverb）不够大？</li>
+<li>修正 Prompt 并再次生成。</li>
+</ol>
+</li>
+</ul>
+<details>
+<summary>点击查看参考思路</summary>
+<ul>
+<li><strong>分析维度</strong>：<ul>
+<li><strong>BPM</strong>：快/中/慢？ -&gt; <code>Upbeat</code> / <code>Mid-tempo</code> / <code>Slow</code></li>
+<li><strong>鼓组</strong>：真鼓？电子鼓？碎拍？ -&gt; <code>Acoustic Drum</code> / <code>808</code> / <code>Breakbeat</code></li>
+<li><strong>吉他音色</strong>：清音？失真？哇音？ -&gt; <code>Clean Guitar</code> / <code>Distorted</code> / <code>Wah-wah</code></li>
+<li><strong>空间</strong>：干？湿？ -&gt; <code>Dry vocals</code> / <code>Atmospheric Reverb</code></li>
+</ul>
+</li>
+<li><strong>修正示例</strong>：如果觉得不够“宽广”，加入 <code>Stadium Rock</code> 或 <code>Wide Stereo</code>。</li>
+</ul>
+</details>
+<hr />
+<h2 id="5-gotchas">5. 常见陷阱与错误 (Gotchas)</h2>
+<h3 id="51-hallucinations">5.1 幻觉歌词与外星语 (Hallucinations)</h3>
+<ul>
+<li><strong>现象</strong>：AI 在间奏（Instrumental）部分突然开始唱莫名其妙的单词，或者中文发音极其奇怪。</li>
+<li><strong>原因</strong>：模型试图填补空白，或者对某些生僻字的音素理解错误。</li>
+<li><strong>解法</strong>：<ul>
+<li>在间奏部分明确标记 <code>[Instrumental]</code>。</li>
+<li>如果发音错误，尝试用<strong>同音字</strong>替换（例如：“在那”唱不准，改成“再纳”试试，虽然字面不通但发音可能对了）。</li>
+<li>对于英文歌词，确保拼写正确。</li>
+</ul>
+</li>
+</ul>
+<h3 id="52-the-cut-off">5.2 歌曲突然中断 (The Cut-off)</h3>
+<ul>
+<li><strong>现象</strong>：歌唱到一半（例如 1 分 50 秒）突然没声音了，或者直接结束。</li>
+<li><strong>原因</strong>：Suno 的单次生成时长限制（通常是 2 分钟或 4 分钟，视版本而定）。</li>
+<li><strong>解法</strong>：<ul>
+<li>这是正常的。你需要使用 <strong>Extend（延展）</strong> 功能（详见第 15 章）。</li>
+<li>如果你希望它是一首短歌，务必在结尾前加上 <code>[Outro]</code> 或 <code>[End]</code>，诱导 AI 走向终止式。</li>
+</ul>
+</li>
+</ul>
+<h3 id="53-tag-stuffing">5.3 风格标签过多 (Tag Stuffing)</h3>
+<ul>
+<li><strong>错误示例</strong>：<code>Pop, Rock, Jazz, EDM, Country, Metal, Happy, Sad, Fast, Slow</code></li>
+<li><strong>后果</strong>：AI 会感到困惑，产出毫无特色的“电梯音乐”或噪音。</li>
+<li><strong>Rule of Thumb</strong>：<strong>少即是多</strong>。限制自己在 3-5 个核心风格词以内。<code>1980s Japanese City Pop</code> 比 <code>Pop, Jazz, Funk, 80s, Japan, Retro, Vinyl</code> 更有效。</li>
+</ul>
+<h3 id="54-brackets-matter">5.4 忽视方括号 (Brackets Matter)</h3>
+<ul>
+<li><strong>错误</strong>：把 <code>(Chorus)</code> 写成了圆括号，或者直接写 <code>Chorus:</code>。</li>
+<li><strong>后果</strong>：AI 可能会把 "Chorus" 这个词直接唱出来（"Verse one... I love you..."）。</li>
+<li><strong>解法</strong>：严格使用方括号 <code>[]</code> 作为元标签，圆括号 <code>()</code> 通常用于歌词内的和声或旁白。</li>
+</ul>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter13.html" class="nav-link prev">← 第 13 章：母带与交付（响度、格式、上线准备）</a><a href="chapter15.html" class="nav-link next">第 15 章：Suno 高级玩法（结构化歌词、风格融合与工程化） →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

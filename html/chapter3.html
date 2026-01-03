@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第 3 章：歌词基础（可唱、可记、可复述）</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">歌曲创作全流程中文教程（作词·作曲·后期·Suno 协作版）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 1 章：歌曲创作地图与产出策略</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 3 章：歌词基础（可唱、可记、可复述）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 4 章：歌词进阶（修辞、隐喻、结构设计）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 5 章：旋律创作（从动机到可传唱旋律线）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 6 章：和声与和弦进行（流行可用、易写易改）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 7 章：曲式与结构（让作品成立的骨架）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 8 章：节奏与 Groove（让歌动起来）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 9 章：编曲与配器（层次、空间、情绪推进）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 10 章：Demo 制作与 DAW 工作流 (把想法变成可听)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 11 章：人声、写唱与录音（把歌词变成“唱出来的意思”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 12 章：混音基础（让所有东西各就各位）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 13 章：母带与交付（响度、格式、上线准备）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 14 章：Suno 入门协作（从提示词到可控产出）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 15 章：Suno 高级玩法（结构化歌词、风格融合与工程化）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 16 章：版权、署名与职业化（把作品变成资产）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="3">第 3 章：歌词基础（可唱、可记、可复述）</h1>
+<h2 id="1">1. 开篇段落</h2>
+<p>欢迎来到歌曲创作的核心地带。</p>
+<p>在上一章，我们解决了“写什么”的问题（主题与叙事）。本章我们将解决“怎么写”的问题。很多初学者最大的误区，是<strong>把“歌词”当成“诗”或“散文”来写</strong>。</p>
+<p><strong>歌词不是用来阅读的文本，而是为声音服务的脚本。</strong>
+它的本质是<strong>听觉艺术</strong>。一首优秀的歌词，必须在没有字幕的情况下，也能让人听清 60% 以上的内容；必须顺应人类的呼吸生理；必须拥有像钩子一样的记忆点。</p>
+<p>本章你将掌握：</p>
+<ol>
+<li><strong>听觉金字塔</strong>：为什么好词首先要“好”。</li>
+<li><strong>律动与呼吸</strong>：如何控制字数密度，让歌词自带节奏感。</li>
+<li><strong>韵律系统</strong>：流行音乐中押韵的实战技巧（不仅是压韵脚）。</li>
+<li><strong>结构功能</strong>：主歌与副歌的写作逻辑差异。</li>
+<li><strong>Suno 深度应用</strong>：如何通过“提示词排版学”，精准控制 AI 的段落识别与演唱情绪。</li>
+</ol>
+<hr />
+<h2 id="2">2. 文字论述</h2>
+<h3 id="21">2.1 歌词的金字塔结构</h3>
+<p>如果在写词时感到卡顿，通常是因为你试图同时解决太多问题。请按照以下优先级思考：</p>
+<div class="codehilite"><pre><span></span><code>       /\
+      /  \        [ Level 3: 意境/隐喻 ]
+     /    \       (歌词的高级修辞，让作品耐人寻味)
+    /------\
+   /        \     [ Level 2: 叙事/逻辑 ]
+  /          \    (故事讲通了吗？听众听懂了吗？)
+ /------------\
+/              \  [ Level 1: 声音/律动 ]  &lt;-- 本章重点！
+----------------
+(发音是否顺口？声调是否倒字？呼吸是否自然？)
+</code></pre></div>
+
+<ul>
+<li><strong>Rule of Thumb（经验法则）</strong>：<strong>Level 1 &gt; Level 2 &gt; Level 3</strong>。如果一句词唱起来拗口（Level 1 失败），哪怕意境再美（Level 3），在流行歌里也是废词。</li>
+</ul>
+<h3 id="22">2.2 声音层核心：口语化与倒字</h3>
+<h4 id="221-the-melodic-clash">2.2.1 什么是“倒字”（The Melodic Clash）</h4>
+<p>中文歌词独有的难点在于<strong>声调（四声）</strong>。中文本身自带旋律线：</p>
+<ul>
+<li>一声（—）：高平</li>
+<li>二声（/）：上扬</li>
+<li>三声（V）：先降后升（低音）</li>
+<li>四声（\）：下行</li>
+</ul>
+<p><strong>当歌词的自然声调与乐曲旋律走向相反时，就会发生“倒字”，导致听众误解。</strong></p>
+<p>| 旋律走向 | 危险的填词 | 听感后果 | 推荐填词 |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">旋律走向</th>
+<th style="text-align: left;">危险的填词</th>
+<th style="text-align: left;">听感后果</th>
+<th style="text-align: left;">推荐填词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Do -&gt; Sol</strong> (上行)</td>
+<td style="text-align: left;">“下(4) 楼(2)”</td>
+<td style="text-align: left;">听成“虾篓”</td>
+<td style="text-align: left;">“离(2) 开(1)”</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Sol -&gt; Do</strong> (下行)</td>
+<td style="text-align: left;">“拔(2) 起(3)”</td>
+<td style="text-align: left;">听成“爸气”</td>
+<td style="text-align: left;">“落(4) 下(4)”</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>避坑指南</strong>：在副歌最高音处，尽量避免使用<strong>三声字</strong>（上声）和<strong>闭口音</strong>（i, u, ü），这会让歌手喉头紧缩，难以演唱。</li>
+</ul>
+<h4 id="222-vs">2.2.2 口音 vs 开口音</h4>
+<p>字的发音决定了歌曲的“亮度”和“力量感”。</p>
+<ul>
+<li><strong>开口音 (a, o, e, ai, ao, an, ang)</strong>：嘴巴张大，声音洪亮、外放。<strong>适合副歌爆发。</strong></li>
+<li><strong>闭口音 (i, u, ü, in, un, ing)</strong>：嘴巴微张，声音细腻、内敛。<strong>适合主歌叙述。</strong></li>
+</ul>
+<h3 id="23">2.3 节奏与密度：控制呼吸</h3>
+<p>歌词的节奏感，源于<strong>长短句的交替</strong>和<strong>每句字数的控制</strong>。</p>
+<h4 id="231-7-11">2.3.1 7-11 字法则</h4>
+<p>流行歌曲（非 Rap）最舒适的单句字数通常在 7 到 11 字之间。</p>
+<ul>
+<li><code>&lt; 5 字</code>：短促，适合 Pre-Chorus 制造紧张感。</li>
+<li><code>7-11 字</code>：标准乐句，适合叙事和抒情。</li>
+<li><code>&gt; 14 字</code>：若不分段，歌手会缺氧，AI 会急促念词（变成鼠来宝）。</li>
+</ul>
+<h4 id="232-2-4-2">2.3.2 2-4-2 节奏型</h4>
+<p>不要让每句话都一样长。尝试通过长短变化制造律动。</p>
+<ul>
+<li><em>呆板写法</em>：7字，7字，7字，7字。</li>
+<li><em>律动写法</em>：4字（短），4字（短），11字（长长长），3字（收尾）。</li>
+</ul>
+<h3 id="24">2.4 押韵实战：听觉的“归属感”</h3>
+<p>不必死磕《平水韵》，流行歌讲究“韵母近似”。</p>
+<h4 id="_1">常用韵辙（流行歌五大金刚）</h4>
+<ol>
+<li><strong>江阳辙 (ang/iang/uang)</strong>：气势最强，最适合热血、摇滚、宏大副歌。<ul>
+<li><em>词库</em>：光、狂、强、方、浪、长。</li>
+</ul>
+</li>
+<li><strong>言前辙 (an/ian/uan)</strong>：最常用，百搭，温暖且自然。<ul>
+<li><em>词库</em>：天、远、边、见、面、缘。</li>
+</ul>
+</li>
+<li><strong>发花辙 (a/ia/ua)</strong>：开放，情绪宣泄感强。<ul>
+<li><em>词库</em>：家、花、下、沙、怕、差。</li>
+</ul>
+</li>
+<li><strong>一七辙 (i/ü)</strong>：细腻，尖锐，适合疼痛、刺痛、冷清的主题。<ul>
+<li><em>词库</em>：雨、你、离、忆、去、迷。</li>
+</ul>
+</li>
+<li><strong>人辰辙 (en/in/un)</strong>：深沉，适合压抑、思考、独白。<ul>
+<li><em>词库</em>：深、真、分、门、人、心。</li>
+</ul>
+</li>
+</ol>
+<ul>
+<li><strong>技巧</strong>：<strong>换韵</strong>。主歌用压抑的韵（如人辰），副歌换成开放的韵（如江阳），能物理层面提升情绪。</li>
+</ul>
+<hr />
+<h2 id="3_1">3. 结构功能：主歌与副歌的职责</h2>
+<p>歌词不仅是句，是<strong>功能的组合</strong>。</p>
+<p>| 结构 | 英文标记 | 功能目标 | 写作策略 | 能量值 |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">结构</th>
+<th style="text-align: left;">英文标记</th>
+<th style="text-align: left;">功能目标</th>
+<th style="text-align: left;">写作策略</th>
+<th style="text-align: left;">能量值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Intro</strong></td>
+<td style="text-align: left;">Intro</td>
+<td style="text-align: left;">氛围铺垫</td>
+<td style="text-align: left;">通常纯音乐或少量念白</td>
+<td style="text-align: left;">🔈</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>主歌</strong></td>
+<td style="text-align: left;">Verse (A)</td>
+<td style="text-align: left;"><strong>提供信息</strong></td>
+<td style="text-align: left;">交代时间、地点、人物。多用名词、动作。叙述性强。</td>
+<td style="text-align: left;">🔉</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>预副歌</strong></td>
+<td style="text-align: left;">Pre-Chorus (B)</td>
+<td style="text-align: left;"><strong>导向/爬升</strong></td>
+<td style="text-align: left;">缩短句式，制造悬念。抛出问题，等待解决。</td>
+<td style="text-align: left;">🔊</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>副歌</strong></td>
+<td style="text-align: left;">Chorus (C)</td>
+<td style="text-align: left;"><strong>宣泄情感</strong></td>
+<td style="text-align: left;">总结性、概括性。多用形容词、金句。反复重复 Hook。</td>
+<td style="text-align: left;">📢 (Max)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>桥段</strong></td>
+<td style="text-align: left;">Bridge (D)</td>
+<td style="text-align: left;"><strong>反转/新视角</strong></td>
+<td style="text-align: left;">节奏、韵脚突变。打破听觉疲劳。</td>
+<td style="text-align: left;">🔉/🔊</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4-suno">4. Suno 专栏：结构化提示词工程学</h2>
+<p>Suno 等 AI 模型的原理是“序列预测”。通过标准的<strong>元标签 (Meta Tags)</strong> 和<strong>符号排版</strong>，你可以像编程一样控制歌曲结构。</p>
+<h3 id="41">4.1 核心结构标签 (必背)</h3>
+<p>请将这些标签<strong>独占一行</strong>，并使用方括号 <code>[]</code>。</p>
+<ul>
+<li><code>[Intro]</code>：前奏（AI 会生成一段纯音乐铺垫）。</li>
+<li><code>[Verse]</code> / <code>[Verse 1]</code> / <code>[Verse 2]</code>：主歌。</li>
+<li><code>[Pre-Chorus]</code>：预副歌（AI 倾向于提升音高和鼓点密度）。</li>
+<li><code>[Chorus]</code>：副歌（AI 会使用全曲最令人印象深刻的旋律）。</li>
+<li><code>[Bridge]</code>：桥段。</li>
+<li><code>[Guitar Solo]</code> / <code>[Interlude]</code>：间奏（强制 AI 停止演唱，展示乐器）。</li>
+<li><code>[Outro]</code>：尾奏（淡出或结束）。</li>
+<li><code>[End]</code>：强制结束标记。</li>
+</ul>
+<h3 id="42">4.2 歌词内的微操指令</h3>
+<p>除了结构，你还可以在歌词行间插入指令来控制演唱方式。</p>
+<ul>
+<li>
+<p><strong>伴唱与和声</strong>：使用圆括号 <code>()</code>。
+    &gt; 孤独的夜 (Ooh yeah)
+    &gt; 谁在哭泣 (谁在哭泣)</p>
+</li>
+<li>
+<p><strong>喊叫与特殊唱法</strong>：
+    &gt; [Verse]
+    &gt; 这种感觉太糟糕 (Spoken)
+    &gt; 就像被世界抛掉
+    &gt; [Chorus]
+    &gt; 给我力量 (Shout!)</p>
+</li>
+<li>
+<p><strong>强制切分/断句</strong>：Suno 极其依赖标点符号。</p>
+<ul>
+<li><code>，</code> (逗号)：短暂停顿。</li>
+<li><code>。</code> 或 <code>换行</code>：长停顿，乐句束。</li>
+<li><code>...</code>：拖长音或渐弱。</li>
+<li><em>技巧</em>：如果你觉得 AI 唱得太赶，<strong>增加换行</strong>。</li>
+</ul>
+</li>
+</ul>
+<h3 id="43-suno">4.3 解决 Suno 的“副歌不重复”问题</h3>
+<p>人类歌手看到 <code>Chorus x2</code> 知道要唱两遍，但 Suno 有时会忽略。
+<strong>Rule of Thumb</strong>：<strong>物理复制粘贴</strong>。
+如果你希望副歌唱两遍，请在 Prompt 框里把副歌文字完整写两遍：</p>
+<blockquote>
+<p>[Chorus]
+这是一个疯狂的世界
+我们都在寻找解药</p>
+<p>[Chorus - Repeat]
+这是一个疯狂的世界
+我们都在寻找解药</p>
+</blockquote>
+<hr />
+<h2 id="5">5. 本章小结</h2>
+<ol>
+<li><strong>声音 &gt; 意义</strong>：写完歌词必须朗读。如果念着别扭，唱着一定难受。</li>
+<li><strong>避免倒字</strong>：高音区少用三声字（上声），多用开口音。</li>
+<li><strong>韵脚策略</strong>：主歌叙事可用闭口韵，副歌爆发尽量用开口韵（江阳/发花）。</li>
+<li><strong>结构分工</strong>：Verse 负责讲故事（画面），Chorus 负责讲道理（情绪）。</li>
+<li><strong>Suno 交互</strong>：不要只扔纯文本。善用 <code>[Structure Tags]</code> 和 <code>(Ad-libs)</code> 括号，像写代码一样写歌词。</li>
+</ol>
+<hr />
+<h2 id="6">6. 练习题</h2>
+<blockquote>
+<p><strong>建议用时</strong>：60-90 分钟
+<strong>工具准备</strong>：纸笔、手机录音机（用于自己试唱）、Suno 账号（可选）。</p>
+</blockquote>
+<h3 id="50">基础题（50%）</h3>
+<p><strong>习题 1：韵脚归类与情绪匹配</strong>
+请分析以下三个韵脚组，并为其匹配最合适的歌曲情绪场景（连线题）。</p>
+<ul>
+<li><strong>A组</strong>：光、狂、浪、闯 (ang/uang)</li>
+<li><strong>B组</strong>：雨、语、虚、去 (ü/i)</li>
+<li><strong>C组</strong>：真、深、闷、沉 (en)</li>
+</ul>
+<p><strong>可选情绪</strong>：</p>
+<ol>
+<li>深夜独自抽烟的忧郁男声。</li>
+<li>体育场几万人合唱的励志摇滚。</li>
+<li>江南水乡的细腻古风女声。</li>
+</ol>
+<details>
+<summary>点击查看答案与提示</summary>
+<ul>
+<li><strong>答案</strong>：<ul>
+<li><strong>A组 (江阳辙)</strong> -&gt; <strong>2. 体育场励志摇滚</strong>（开口音，洪亮，有力量）。</li>
+<li><strong>B组 (一七辙)</strong> -&gt; <strong>3. 细腻古风女声</strong>（齐齿/撮口音，尖细，唯美）。</li>
+<li><strong>C组 (人辰辙)</strong> -&gt; <strong>1. 深夜忧郁男声</strong>（闭口音，沉闷，内省）。</li>
+</ul>
+</li>
+</ul>
+</details>
+<p><strong>习题 2：倒字修正（听觉测试）</strong>
+旋律是 <code>5 - 3 - 1</code> (Sol - Mi - Do)，这是一个明显的<strong>下行</strong>旋律。
+原词写的是：“爬上去”。
+请分析为什么这句词有问题，并给出 2 个修改方案（保持三字词，意思可以不同）。</p>
+<details>
+<summary>点击查看答案与提示</summary>
+<ul>
+<li><strong>分析</strong>：<ul>
+<li>“爬(pá)”是阳平（二声），语势上扬；“上(shàng)”是去声，语势下行；“去(qù)”是去声，语势下行。</li>
+<li>主要冲突点在第一个字。“爬”字通常暗示向上动作，而旋律 <code>Sol</code> 是高音起始，这点尚可，但如果后续接的是下行旋律，听感上会有一种“泄气”的感觉，或者把“爬”唱成“怕”。</li>
+<li>更严重的冲突是意象冲突：动词是“上”，旋律却是“下”。</li>
+</ul>
+</li>
+<li><strong>修改方案</strong>：<ul>
+<li><strong>方案 A (动作契合)</strong>：“落下来” (Luò Xià Lái) —— 字义下行，旋律下行，完美贴合。</li>
+<li><strong>方案 B (态描述)</strong>：“看这里” (Kàn Zhè Lǐ) —— 中性词，声调适配度高。</li>
+<li><strong>方案 C (反向情感)</strong>：“太可惜” (Tài Kě Xī) —— 叹息感，适合下行旋律。</li>
+</ul>
+</li>
+</ul>
+</details>
+<p><strong>习题 3：Suno 标签纠错</strong>
+以下是一段丢给 Suno 的提示词，但这会导致 AI 生成混乱。请找出 3 个错误并修正。</p>
+<div class="codehilite"><pre><span></span><code>(Verse)
+今天天气不错，
+我走在街上。
+Chorus
+突然下起大雨
+我没有带伞
+(吉他独奏)
+</code></pre></div>
+
+<details>
+<summary>点击查看答案与提示</summary>
+<ul>
+<li><strong>错误分析</strong>：<ol>
+<li><code>(Verse)</code>：标签应该使用方括号 <code>[]</code>，圆括号 <code>()</code> 通常用于伴唱或和声。</li>
+<li><code>Chorus</code>：没有加括号，AI 会把 "Chorus" 这个词唱出来，而不是识别为结构。</li>
+<li><code>(吉他独奏)</code>：中文标签虽然有时能识别，但英文 <code>[Guitar Solo]</code> 稳定性高得多。</li>
+<li><em>排版问题</em>：段落之间没有空行，AI 容易混淆。</li>
+</ol>
+</li>
+<li><strong>修正后的版本</strong>：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>[Verse]
+今天天气不错
+我走在街上
+
+[Chorus]
+突然下起大雨
+我没有带伞
+
+[Guitar Solo]
+</code></pre></div>
+
+</details>
+<hr />
+<h3 id="50_1">挑战题（50%）</h3>
+<p><strong>习题 4：Hook 升级训练（从平庸到抓耳）</strong>
+<strong>原始句</strong>：“我很爱她，但是她不爱我，我很伤心。”
+这是一句典型的大白话，毫无记忆点。请运用本章知识（韵脚、修辞、反差），将其改写成一句 <strong>副歌 Hook</strong>。</p>
+<ul>
+<li><strong>要求</strong>：<ol>
+<li>字数控制在 8-12 字。</li>
+<li>必须押韵。</li>
+<li>尝试使用“隐喻”或“动作”。</li>
+</ol>
+</li>
+</ul>
+<details>
+<summary>点击查看答案与提示</summary>
+<ul>
+<li><strong>思路提示</strong>：<ul>
+<li>把“爱”变成动作（拥抱、亲吻、挡子弹）。</li>
+<li>把“不爱”变成冷漠的反馈（推开、转身、静音）。</li>
+<li>把“伤心”变成物理痛感（碎、裂、沉）。</li>
+</ul>
+</li>
+<li><strong>参考答案</strong>：<ul>
+<li><em>版本 1 (深情/人辰韵)</em>：<strong>我为你关上门，你却为他留着灯。</strong> (对比感)</li>
+<li><em>版本 2 (摇滚/言前韵)</em>：<strong>站在的左边，却隔着几光年。</strong> (夸张空间感)</li>
+<li><em>版本 3 (备胎/一七韵)</em>：<strong>我是你的插曲，你却是我的唯一。</strong> (身份定义)</li>
+</ul>
+</li>
+</ul>
+</details>
+<p><strong>习题 5：全结构填词（Suno 准备）</strong>
+<strong>主题</strong>：城市里的夜班便利店。
+<strong>要求</strong>：请写出完整的歌词结构，包含标签。</p>
+<ul>
+<li><strong>Verse 1</strong>：描写环境（冷柜、微波炉、自动门声音）。</li>
+<li><strong>Pre-Chorus</strong>：描写心情（疲惫、看着窗外）。</li>
+<li><strong>Chorus</strong>：核心表达（孤独者的庇护所）。</li>
+<li><strong>Bonus</strong>：在合适的位置加入一句 Ad-libs（背景人声）。</li>
+</ul>
+<details>
+<summary>点击查看答案与提示</summary>
+<ul>
+<li><strong>参考范例</strong>：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>[Verse 1]
+冷柜嗡嗡作响 第几十次循环
+微波炉的倒数 还有三秒半
+自动门说欢迎光临 却没有人进来
+只有一只流浪猫 蹲在门外发呆
+
+[Pre-Chorus]
+凌晨三点的城市 睡得太安稳
+只有这盏灯 光线还温存
+(Is anybody out there?)
+
+[Chorus]
+这里是孤独者的 24小时中转站
+贩卖廉价的便当 和短暂的温暖
+不需要多余交谈 也不必说晚安
+天亮之后 我们都将 独自去流浪
+</code></pre></div>
+
+</details>
+<p><strong>习题 6：节奏律动设计（Phrasing）</strong>
+这道题不写词，只写“节奏骨架”。
+请设计一个副歌的节奏型，用 <code>X</code> 代表字，用 <code>O</code> 代表拖长音/停顿。
+<strong>目标</strong>：创造一种“切分感”或“急促感”。</p>
+<details>
+<summary>点击查看答案与提示</summary>
+<ul>
+<li><strong>普通节奏</strong>：X X X X | X X X X (呆板)</li>
+<li>
+<p><strong>挑战答案</strong>：</p>
+<ul>
+<li>
+<p><em>切分感 (Syncopation)</em>：
+    O X X O X | O X X O (空拍进，重音后置)
+    <em>对应词例：(空)爱 没 (空)错 | (空)只 怪 (空)</em></p>
+</li>
+<li>
+<p><em>急促感 (Rapid fire)</em>：
+    XXXX XX O | XXXX XX O
+    <em>对应词例：别再跟我 说抱歉 | 别再浪费 我时间</em></p>
+</li>
+</ul>
+</li>
+</ul>
+</details>
+<hr />
+<h2 id="7-gotchas">7. 常见陷阱与错误 (Gotchas)</h2>
+<h3 id="1_1">💀 陷阱 1：歌词太“满”，没有气口</h3>
+<ul>
+<li><strong>现象</strong>：如果你写了连续 4 行 12 个字的长句，Suno 会因为找不到呼吸点，生成出类似“念经”或“快嘴 Rap”的效果，即使你选的是慢歌风格。</li>
+<li><strong>修正</strong>：<strong>删词</strong>。敢于留白。或者人为插入 <code>(Pause)</code> 或逗号。</li>
+<li><strong>Rule</strong>：如果你自己一口气读不完这句词，AI 也唱不好。</li>
+</ul>
+<h3 id="2_1">💀 陷阱 2：滥用华丽辞藻（堆砌）</h3>
+<ul>
+<li><strong>现象</strong>：满篇“琉璃、殇、繁华、落尽”，却看不懂谁在干什么。</li>
+<li><strong>修正</strong>：<strong>名词动词化</strong>。好歌词往往用最简单的词组合出新意。<ul>
+<li><em>Bad</em>: 悲伤逆流成河。</li>
+<li><em>Good</em>: 听见下雨的声音。（简单，但有通感）</li>
+</ul>
+</li>
+</ul>
+<h3 id="3suno">💀 陷阱 3：Suno 的“幻觉前奏”</h3>
+<ul>
+<li><strong>现象</strong>：在 <code>[Verse]</code> 之前，Suno 可能会自作聪明地唱一些无意义的词（如 "Here we go", "Yeah"）。</li>
+<li><strong>修正</strong>：<ol>
+<li>在开头明确写上 <code>[Intro]</code>。</li>
+<li>或者在歌词最前面加一段 <code>[Instrumental Intro]</code>。</li>
+<li>如果是 Instrumental 模式却有人，尝试在 Style 栏加入 <code>Instrumental</code> 并在歌词栏留空或仅写 <code>[Instrumental]</code>。</li>
+</ol>
+</li>
+</ul>
+<h3 id="4">💀 陷阱 4：结构混乱导致的“曲式迷路”</h3>
+<ul>
+<li><strong>现象</strong>：歌曲唱完副歌突然结束，或者主歌无限循环进不去副歌。</li>
+<li><strong>原因</strong>：没有使用 <code>[Chorus]</code> 标签，或者 Verse 写得太像 Chorus（情绪太高）。</li>
+<li><strong>修正</strong>：确保 <code>[Verse]</code> 的文字平实、长句多；<code>[Chorus]</code> 的文字短促、重复多、有爆发力。AI 是根据文字的密度和重复度来辅助判断段落的。</li>
+</ul>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter2.html" class="nav-link prev">← 第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”）</a><a href="chapter4.html" class="nav-link next">第 4 章：歌词进阶（修辞、隐喻、结构设计） →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

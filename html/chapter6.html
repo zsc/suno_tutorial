@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第 6 章：和声与和弦进行（流行可用、易写易改）</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">歌曲创作全流程中文教程（作词·作曲·后期·Suno 协作版）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 1 章：歌曲创作地图与产出策略</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 3 章：歌词基础（可唱、可记、可复述）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 4 章：歌词进阶（修辞、隐喻、结构设计）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 5 章：旋律创作（从动机到可传唱旋律线）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 6 章：和声与和弦进行（流行可用、易写易改）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 7 章：曲式与结构（让作品成立的骨架）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 8 章：节奏与 Groove（让歌动起来）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 9 章：编曲与配器（层次、空间、情绪推进）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 10 章：Demo 制作与 DAW 工作流 (把想法变成可听)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 11 章：人声、写唱与录音（把歌词变成“唱出来的意思”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 12 章：混音基础（让所有东西各就各位）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 13 章：母带与交付（响度、格式、上线准备）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 14 章：Suno 入门协作（从提示词到可控产出）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 15 章：Suno 高级玩法（结构化歌词、风格融合与工程化）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 16 章：版权、署名与职业化（把作品变成资产）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="6">第 6 章：和声与和弦进行（流行可用、易写易改）</h1>
+<h2 id="1">1. 开篇：和声是情绪的滤镜与容器</h2>
+<p>如果旋律是歌曲的“骨肉/主角”，节奏是“心跳”，那么和声就是<strong>“环境、灯光与滤镜”</strong>。</p>
+<p>试想一句简单的旋律：“我好想你”。</p>
+<ul>
+<li>配上 C 大调主和弦（I）：这是温暖、坦然的想念。</li>
+<li>配上 A 小调主和弦（vi）：这是悲伤、孤独的想念。</li>
+<li>配上 F 大七和弦（IVmaj7）：这是充满都市感、或许有些微醺的想念。</li>
+<li>配上 E7 和弦（III7）：这是撕心裂肺、纠结痛苦的想念。</li>
+</ul>
+<p><strong>本章目标</strong>：</p>
+<ul>
+<li><strong>直觉化</strong>：不画五线谱，用 T-S-D 情绪三角理解所有和声运动。</li>
+<li><strong>工具箱</strong>：掌握 5 套“工业级”流行和弦模版（从欧美金曲到华语情歌）。</li>
+<li><strong>高级感</strong>：学会“加花”（Extensions）和“低音倒置”（Inversions），告别儿歌感。</li>
+<li><strong>Suno 专栏</strong>：如何用自然语言“骗”出 AI 的高级和声，以及如何修补 AI 生成的烂和声。</li>
+</ul>
+<hr />
+<h2 id="2-t-s-d">2. 核心逻辑：T-S-D 情绪三角</h2>
+<p>不要死记几百个和弦指法。在流行歌的语境下，任何和弦在任何时刻只扮演 <strong>三个角色（功能）</strong> 之一。</p>
+<h3 id="21">2.1 角色定义</h3>
+<ol>
+<li>
+<p><strong>家 (Tonic, 主功能 T)</strong></p>
+<ul>
+<li><strong>代表</strong>：I (1级), vi (6级)。</li>
+<li><strong>听感</strong>：稳定、松弛、答案、句号。</li>
+<li><strong>作用</strong>：乐段的开始或结束。所有的折腾，都是为了回到这里。</li>
+</ul>
+</li>
+<li>
+<p><strong>风景/离家 (Subdominant, 下属功能 S)</strong></p>
+<ul>
+<li><strong>代表</strong>：IV (4级), ii (2级)。</li>
+<li><strong>听感</strong>：流动、展开、柔和的力、像是在旅途中。</li>
+<li><strong>作用</strong>：它是连接“家”和“悬崖”的桥梁，负责把故事铺陈开来。</li>
+</ul>
+</li>
+<li>
+<p><strong>悬崖/回推 (Dominant, 属功能 D)</strong></p>
+<ul>
+<li><strong>代表</strong>：V (5级), iii (3级，常做属功能延伸), vii° (7级减)。</li>
+<li><strong>听感</strong>：紧张、不稳定、极度渴望解决、问号。</li>
+<li><strong>作用</strong>：像拉紧的橡皮筋，必须弹回“家”（或者故意去别的地方制造惊吓）。</li>
+</ul>
+</li>
+</ol>
+<h3 id="22-ascii">2.2 情绪流向图 (ASCII)</h3>
+<p>绝大多数好听的流行歌，都在玩弄这个能量循环：</p>
+<div class="codehilite"><pre><span></span><code>    [ T：家/安稳 ]  &lt;=================== (解决/释放) ===================+
+       (C, Am)                                                          |
+
+       (C, Am)                                                          |
+         |                                                              |
+         | (出发)                                                       |
+         v                                                              |
+
+    [ S：在路上/叙事 ]  ---------------&gt;  [ D：悬崖/高潮前夕 ] ---------+
+       (F, Dm)           (推向高潮)           (G, E7, Bdim)
+</code></pre></div>
+
+<blockquote>
+<p><strong>Rule-of-Thumb（经验法则）</strong>：</p>
+<ul>
+<li>写<strong>主歌</strong>（Verse）：多在 T 和 S 之间徘徊，少用 D。保持情绪平稳叙事。</li>
+<li>写<strong>副歌</strong>（Chorus）：必须要有 D -&gt; T 的强力解决，制造“爽感”。</li>
+<li>不知道接什么？<strong>画个圆圈</strong>：<code>1 -&gt; 4 -&gt; 5 -&gt; 1</code> 永远不会错。</li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="3-the-money-progressions">3. 工业级和弦套路 (The Money Progressions)</h2>
+<p>这里列出 5 种最值钱的“万能公式”。初学者请直接套用，职业音乐人也每天都在用。（均以 C 大调/Am 小调为例）</p>
+<h3 id="a-the-axis-1-5-6-4">A. 欧美万能轴 (The Axis): <code>1 - 5 - 6 - 4</code></h3>
+<ul>
+<li><strong>和弦</strong>：C -&gt; G -&gt; Am -&gt; F</li>
+<li><strong>特点</strong>：极度顺畅，正能量，充满希望。无数欧美金曲（Taylor Swift, Beatles, Ed Sheeran）的基石。</li>
+<li><strong>变体</strong>：<code>6 - 4 - 1 - 5</code>（从 Am 开始，变成忧郁中带着力量）。</li>
+</ul>
+<h3 id="b-the-4536-4-5-3-6">B. 华语情歌王 (The 4536): <code>4 - 5 - 3 - 6</code></h3>
+<ul>
+<li><strong>和弦</strong>：F -&gt; G -&gt; Em -&gt; Am</li>
+<li><strong>特点</strong>：<strong>副歌杀器</strong>。华语乐坛 70% 的情歌副歌都是这个骨架。</li>
+<li><strong>逻辑</strong>：它不从 1 级开始，而是从 4 级（风景）开始，推向 5 级（紧张），却意外落入 3 级（感伤）和 6 级（小调家），形成一种“爱而不得”的纠结感。</li>
+<li><strong>接龙</strong>：后面通常接 <code>2 - 5 - 1</code> (Dm - G - C) 来结束。</li>
+</ul>
+<h3 id="c-royal-road-j-pop-4-5-3-6-2-5-1">C. 王道进行 (Royal Road / J-Pop): <code>4 - 5 - 3 - 6 - 2 - 5 - 1</code></h3>
+<ul>
+<li><strong>和弦</strong>：Fmaj7 -&gt; G7 -&gt; Em7 -&gt; Am7 -&gt; Dm7 -&gt; G7 -&gt; Cmaj7</li>
+<li><strong>特点</strong>：日本流行乐（J-Pop、动漫歌曲）的核心。比华语 4536 更强调 <strong>7和弦</strong> 的色彩，听起来更华丽、更像“少年漫”。</li>
+</ul>
+<h3 id="d-pachelbels-1-5-6-3-4-1-4-5">D. 悲伤卡农 (Pachelbel's): <code>1 - 5 - 6 - 3 - 4 - 1 - 4 - 5</code></h3>
+<ul>
+<li><strong>和弦</strong>：C -&gt; G -&gt; Am -&gt; Em -&gt; F -&gt; C -&gt; F -&gt; G</li>
+<li><strong>特点</strong>：极其催泪，回忆杀，毕业季专用。低音呈阶梯状下行，非常稳固。</li>
+<li><strong>代表作</strong>：《勇气》、《挥着翅膀的女孩》、Maroon 5《Memories》。</li>
+</ul>
+<h3 id="e-trap-minor-loop-i-vi-vii">E. 陷阱/说唱循环 (Trap Minor Loop): <code>i - VI - VII</code></h3>
+<ul>
+<li><strong>和弦</strong>：Am -&gt; F -&gt; G (注意这里以小调为中心)</li>
+<li><strong>特点</strong>：黑暗、史诗感、不断循环。适合 Hip-hop 或史诗预告片。</li>
+</ul>
+<hr />
+<h2 id="4">4. 和声进阶：如何让听感“变贵”？</h2>
+<p>觉得三和弦像儿歌？试试下面三个维度的升级。</p>
+<h3 id="41-extensions">4.1 色彩升级 (Extensions)</h3>
+<p>把三和弦的三个音，变成四个甚至五个音。</p>
+<ul>
+<li><strong>Sus2 / Sus4 (挂留和弦)</strong><ul>
+<li><em>操作</em>：把 3 音换成 2 音或 4 音。</li>
+<li><em>听感</em>：<strong>中性、空气感、甚至科技感</strong>。没有明确的开心（大调）或悲伤（小调）。</li>
+<li><em>Suno 关键词</em>：<code>Ethereal</code>, <code>Open</code>, <code>Modern</code>, <code>Ambient</code>.</li>
+</ul>
+</li>
+<li><strong>Maj7 (大七和弦)</strong><ul>
+<li><em>操作</em>：在 1 级或 4 级和弦上加一个 7 音。</li>
+<li><em>听感</em>：<strong>都市、浪漫、微醺、City Pop</strong>。</li>
+<li><em>Suno 关键词</em>：<code>Jazzy</code>, <code>Sophisticated</code>, <code>City Pop</code>, <code>Lo-fi</code>.</li>
+</ul>
+</li>
+<li><strong>Add9 (加九和弦)</strong><ul>
+<li><em>操作</em>：在三和弦基础上再加一个 2 音（9音）。</li>
+<li><em>听感</em>：<strong>温暖、青春回忆、圣歌感</strong>。</li>
+<li><em>Suno 关键词</em>：<code>Warm</code>, <code>Nostalgic</code>, <code>Anthemic</code>.</li>
+</ul>
+</li>
+</ul>
+<h3 id="42-inversions-slash-chords">4.2 低音倒置 (Inversions / Slash Chords)</h3>
+<p>这是编曲新手与老手的最大分水岭。
+<strong>原则</strong>：让低音（Bass）走得像旋律一样平滑，尽量按音阶走路，不要跳来跳去。</p>
+<ul>
+<li><strong>案例</strong>：你想走 <code>1 -&gt; 4</code> (C -&gt; F)。<ul>
+<li><em>普通弹法</em>：低音 C 跳到 F (跨度很大)。</li>
+<li><em>高级弹法</em>：<code>1 -&gt; 1/3 -&gt; 4</code> (C -&gt; C/E -&gt; F)。</li>
+<li><em>低音线</em>：Do -&gt; Mi -&gt; Fa (级进上行，推动感极强)。</li>
+</ul>
+</li>
+<li><strong>案例</strong>：你想走 <code>1 -&gt; 6</code> (C -&gt; Am)。<ul>
+<li><em>高级弹法</em>：<code>1 -&gt; 5/7 -&gt; 6</code> (C -&gt; G/B -&gt; Am)。</li>
+<li><em>低音线</em>：Do -&gt; Si -&gt; La (级进下行，像叹息一样顺滑)。</li>
+</ul>
+</li>
+</ul>
+<h3 id="43-borrowed-chords">4.3 借用和弦 (Borrowed Chords)</h3>
+<p>借用一下隔壁调的和弦，制造“意外惊喜”。最常用的一招：<strong>小四级 (iv)</strong>。</p>
+<ul>
+<li>在大调歌里，最后要结束时，本来该用大四级 F (IV)，突然改成小四级 Fm (iv)。</li>
+<li><strong>效果</strong>：瞬间变得遗憾、心碎、电影谢幕感。</li>
+<li><em>进行示例</em>：<code>IV -&gt; iv -&gt; I</code> (F -&gt; Fm -&gt; C)。</li>
+</ul>
+<hr />
+<h2 id="5">5. 和声节奏与结构布局</h2>
+<p>和弦不仅是音高，还是时间的概念。</p>
+<ul>
+<li><strong>和声节奏 (Harmonic Rhythm)</strong>：多久换一个和弦？<ul>
+<li><strong>稀疏（2-4小节换一个）</strong>：适合主歌，留出空间讲故事，听众不累。</li>
+<li><strong>密集（1小节换1-2个）</strong>：适合副歌，能量密度大，推动情绪。</li>
+</ul>
+</li>
+<li><strong>长音踏板 (Pedal Point)</strong>：<ul>
+<li>和弦一直在变 (F -&gt; G -&gt; Am)，但低音 (Bass) 一直按着 C 不放。</li>
+<li><strong>效果</strong>：产生一种“暴风雨前的宁静”或“史诗般的压抑感”，常用于 Bridge 或 Intro。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="6-suno-ai">6. Suno 专项：AI 时代的和声指挥术</h2>
+<p>Suno v3.5/v4 虽然不能直接读懂 <code>Cmaj7 - Am9</code> 这样的指令，但我们可以通过<strong>风格形容词</strong>和<strong>结构标签</strong>来间接控制。</p>
+<h3 id="61">6.1 用提示词控制和声复杂度</h3>
+<p>| 你的目标 | 传统乐理 | <strong>Suno 提示词 (Prompt)</strong> |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">你的目标</th>
+<th style="text-align: left;">传统乐理</th>
+<th style="text-align: left;"><strong>Suno 提示词 (Prompt)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>洗脑神曲/儿歌</strong></td>
+<td style="text-align: left;">大三和弦 (Triads), 1-4-5</td>
+<td style="text-align: left;"><code>Simple chord progression</code>, <code>Catchy</code>, <code>Anthemic</code>, <code>Basic structure</code>, <code>Pop Punk</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>都会/浪漫/R&amp;B</strong></td>
+<td style="text-align: left;">七和弦/九和弦 (Maj7, Add9)</td>
+<td style="text-align: left;"><code>Lush harmonies</code>, <code>Sophisticated</code>, <code>Dreamy</code>, <code>Jazzy chords</code>, <code>Neo-soul</code>, <code>City Pop</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>史诗/电影感</strong></td>
+<td style="text-align: left;">挂留和弦/调式互换</td>
+<td style="text-align: left;"><code>Cinematic</code>, <code>Epic</code>, <code>Modal</code>, <code>Orchestral tension</code>, <code>Suspenseful pads</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>黑暗/抑郁</strong></td>
+<td style="text-align: left;">减和弦/半音下行</td>
+<td style="text-align: left;"><code>Dissonant</code>, <code>Dark</code>, <code>Melancholic</code>, <code>Minor key</code>, <code>Chromatics</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="62-suno">6.2 Suno 工作流：逆向“扒带”</h3>
+<p>很多时候，Suno 会生成非常惊艳但你不知道是什么的和弦。</p>
+<ol>
+<li><strong>生成</strong>：用 <code>Jazz Fusion</code> 或 <code>City Pop</code> 生成一段复杂的音乐。</li>
+<li><strong>分离</strong>：使用 DAW 或在线工具（如 UVR5）分离出伴奏轨道。</li>
+<li><strong>识别</strong>：<ul>
+<li><strong>听觉训练</strong>：听低音（Bass）确定根音，听色彩确定性质。</li>
+<li><strong>软件辅助</strong>：拖入 Logic Pro / Cubase 使用“和弦轨道”分析，或使用插件（如 Scaler 2）。</li>
+</ul>
+</li>
+<li><strong>重构</strong>：一旦知道了 AI 用了什么高级和弦（比如 AI 用了一个绝妙的 <code>Dbmaj9</code>），你就可以在自己的 DAW 里用更好的软音源（如 Keyscape 钢琴）重新弹一遍，替换掉 AI 那个有塑料感的伴奏。</li>
+</ol>
+<h3 id="63-ai">6.3 修复 AI 的“胡言乱语”</h3>
+<p>Suno 偶尔会在和声上“幻觉”（Hallucination），比如贝斯和吉他弹的不是一个和弦。</p>
+<ul>
+<li><strong>Rule-of-Thumb</strong>：如果 AI 生成的旋律极好，但伴奏脏了。<strong>不要犹豫，切掉伴奏</strong>。只保留 AI 的人声（Vocal Stem），自己在 DAW 里配上最简单的 <code>1-5-6-4</code> 或 <code>4-5-3-6</code> 钢琴。通常这能拯救废片变成金曲。</li>
+</ul>
+<hr />
+<h2 id="7">7. 本章练习题</h2>
+<h3 id="30">基础题（30分钟）</h3>
+<p><strong>练习 1：套路听感测试</strong>
+拿起吉他/键盘（或打开 DAW 钢琴窗），分别弹奏以下两组进行，并用一个词形容它们给你的感觉：</p>
+<ol>
+<li><code>C - G - Am - F</code> (1-5-6-4)</li>
+<li><code>F - G - Em - Am</code> (4-5-3-6)</li>
+</ol>
+<details>
+<summary>点击查看参考答案</summary>
+<ul>
+<li><strong>1-5-6-4</strong>: 正向、明亮、欧美感、一直向前走。</li>
+<li><strong>4-5-3-6</strong>: 纠结、温柔、华语/日系感、像是心里有话要说。</li>
+</ul>
+</details>
+<p><strong>练习 2：转位实战</strong>
+在 DAW 中画出 <code>C -&gt; G -&gt; Am</code> 的和弦。
+<strong>任务</strong>：修改中间的 G 和弦，使其低音能连接 C 和 Am 的根音。
+(提示：C 的根音是 C3, Am 的根音是 A2，中间应该是什么音？)</p>
+<details>
+<summary>点击查看参考答案</summary>
+<ul>
+<li>将 G 和弦改为 <strong>G/B</strong>（转位）。</li>
+<li>低音线变成：C (Do) -&gt; B (Si) -&gt; A (La)。这是一条完美的下行线。</li>
+</ul>
+</details>
+<h3 id="60">挑战题（60分钟）</h3>
+<p><strong>练习 3：小四级魔法</strong>
+写一段 4 小节的简单旋律（C大调）。
+前 3 小节用 F - G - C。
+第 4 小节，尝试把 F 换成 <strong>Fm</strong>，并配合旋律修改（把旋律里的 A 音改成 Ab 音）。感受情绪的变化。</p>
+<p><strong>练习 4：Suno 提示词实验</strong>
+在 Suno 中使用同样的歌词，但分别用以下两组 Style Prompt 生成，对比听感差异：</p>
+<ol>
+<li><code>Pop, Simple acoustic guitar, Happy, Basic chords</code></li>
+<li><code>R&amp;B, Neo-soul, Complex harmonies, Lush piano, 90s</code>
+<strong>思考</strong>：第二组生成的旋律是否变得更“绕”了？和声是否更厚了？</li>
+</ol>
+<hr />
+<h2 id="8-gotchas">8. 常见陷阱与错误 (Gotchas)</h2>
+<h3 id="1frequency-clashing">🔴 陷阱 1：音区打架（Frequency Clashing）</h3>
+<ul>
+<li><strong>错误</strong>：在低音区（C2 以下）弹奏密集的和弦（如完整的 Cmaj7）。</li>
+<li><strong>后果</strong>：听起来像是一团浑浊的泥浆。</li>
+<li><strong>解法</strong>：<strong>低音区只留根音和五音</strong>。把 3 音、7 音、9 音全部扔到中高音区（C3 以上）去。这就是所谓的“Open Voicing”（开离排列）。</li>
+</ul>
+<h3 id="2">🔴 陷阱 2：旋律与和声不兼容</h3>
+<ul>
+<li><strong>错误</strong>：和弦用了 G (含有 B 音)，旋律却长唱 C 音。</li>
+<li><strong>后果</strong>：B 和 C 是小二度，极其刺耳（除非作为经过音）。</li>
+<li><strong>解法</strong>：<strong>强拍上的旋律音</strong>最好是当前和弦的内音（1, 3, 5, 7）。如果是 G 和弦，旋律最好落在 G, B, D 上。</li>
+</ul>
+<h3 id="3">🔴 陷阱 3：贪多嚼不烂</h3>
+<ul>
+<li><strong>错误</strong>：为了显摆乐理，一小节换 4 个和弦，每个都是减七或增九。</li>
+<li><strong>后果</strong>：听众跟不上，旋律没法写，像是在听数学题。</li>
+<li><strong>解法</strong>：<strong>Less is More</strong>。好歌往往和声很简单，复杂的交给编曲的音色去处理。记住：和声是服务于旋律的背景板，不要喧宾夺主。</li>
+</ul>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter5.html" class="nav-link prev">← 第 5 章：旋律创作（从动机到可传唱旋律线）</a><a href="chapter7.html" class="nav-link next">第 7 章：曲式与结构（让作品成立的骨架） →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

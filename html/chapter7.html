@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第 7 章：曲式与结构（让作品成立的骨架）</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">歌曲创作全流程中文教程（作词·作曲·后期·Suno 协作版）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 1 章：歌曲创作地图与产出策略</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 3 章：歌词基础（可唱、可记、可复述）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 4 章：歌词进阶（修辞、隐喻、结构设计）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 5 章：旋律创作（从动机到可传唱旋律线）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 6 章：和声与和弦进行（流行可用、易写易改）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 7 章：曲式与结构（让作品成立的骨架）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 8 章：节奏与 Groove（让歌动起来）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 9 章：编曲与配器（层次、空间、情绪推进）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 10 章：Demo 制作与 DAW 工作流 (把想法变成可听)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 11 章：人声、写唱与录音（把歌词变成“唱出来的意思”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 12 章：混音基础（让所有东西各就各位）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 13 章：母带与交付（响度、格式、上线准备）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 14 章：Suno 入门协作（从提示词到可控产出）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 15 章：Suno 高级玩法（结构化歌词、风格融合与工程化）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 16 章：版权、署名与职业化（把作品变成资产）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="7">第 7 章：曲式与结构（让作品成立的骨架）</h1>
+<h2 id="1">1. 开篇：结构是“时间的建筑学”</h2>
+<p>如果说旋律是皮肉，和声是色彩，那么<strong>结构（Structure/Form）</strong>就是歌曲的骨骼与承重墙。</p>
+<p>很多初学者写歌，往往是“写到哪算哪”，导致作品听起来像一团松散的流水账。成熟的创作者通过结构来操控听众的<strong>心理预期</strong>：</p>
+<ol>
+<li><strong>铺垫（Tension）</strong>：制造匮乏感，让听众渴望高潮。</li>
+<li><strong>释放（Release）</strong>：在最恰当的时机给予满足。</li>
+<li><strong>记忆（Repetition）</strong>：通过重复强化钩子（Hook）。</li>
+<li><strong>惊奇（Contrast）</strong>：打破惯性，防止听觉疲。</li>
+</ol>
+<p>本章将教你如何设计这套“心理操控系统”，并深入讲解如何在 Suno AI 中通过“指令编程”来强制执行你的结构设计。</p>
+<hr />
+<h2 id="2">2. 能量模型与核心组件详解</h2>
+<h3 id="21-the-energy-curve">2.1 能量曲线 (The Energy Curve)</h3>
+<p>不要把歌曲看作 A 段 B 段的拼接，而要看作<strong>能量块的流动</strong>。</p>
+<div class="codehilite"><pre><span></span><code>能量强度 (Energy / Dynamics)
+   ^
+   |                                                [FINAL CHORUS]
+   |                                [CHORUS 2]      /#############\
+   |                               /##########\    /###############\
+   |             [CHORUS 1]       /############\  /#################\
+   |            /##########\     /##############\/                   \
+   |    [PRE]  /            \   /                [BRIDGE]             \
+   |   /     \/              \ /                 (Contrast/           \
+   |  /       \      [V2]     |                   Low or High)         \ [OUTRO]
+   | [V1]      \____/         |                                         \_____
+   | (Story)    (Reset)
+   +----------------------------------------------------------------------------&gt; 时间
+</code></pre></div>
+
+<ul>
+<li><strong>V1 (Verse 1)</strong>：能量低。只有底鼓、贝斯、吉他/键盘。人声平静。</li>
+<li><strong>PRE (Pre-Chorus)</strong>：能量爬坡。节奏加密，和声不稳定（如持续的 IV 级或 V 级），制造“不解决”的悬念。</li>
+<li><strong>CHORUS</strong>：能量释放。全频段乐器进入，最高音域，人声加厚。</li>
+<li><strong>V2 (Verse 2)</strong>：能量回落。<strong>注意</strong>：通常比 V1 能量稍高（保留部分打击乐），避免断崖式下跌。</li>
+<li><strong>BRIDGE</strong>：能量异变。可能极低（只有钢琴）或极高（吉他 Solo / 嘶吼）。</li>
+</ul>
+<h3 id="22">2.2 结构组件的功能拆解</h3>
+<h4 id="verse"><strong>Verse（主歌）：叙事的“地板”</strong></h4>
+<ul>
+<li><strong>功能</strong>：提供 5W1H 信息（Who, Where, What, When, Why）。</li>
+<li><strong>特征</strong>：旋律起伏较小，歌词信息密度大，音域通常在中低区。</li>
+<li><strong>Suno 提示</strong>：AI 生成 Verse 时容易罗嗦，需控制行数（4-8 行）。</li>
+</ul>
+<h4 id="pre-chorus"><strong>Pre-Chorus（导歌/预副歌）：情绪的“助跑”</strong></h4>
+<ul>
+<li><strong>功能</strong>：连接主副歌，从“叙事”切换到“抒情”。</li>
+<li><strong>特征</strong>：旋律线通常呈上升趋势，节奏变密（如从 8 分音符变成 16 分音符），和弦倾向于属和弦（V 级）以建立回归主音的渴望。</li>
+<li><strong>金句法则</strong>：Pre-Chorus 的最后一句通常不押韵，或者是长音，为了引爆副歌。</li>
+</ul>
+<h4 id="chorus"><strong>Chorus（副歌）：记忆的“锚点”</strong></h4>
+<ul>
+<li><strong>功能</strong>：总结全曲核心思想，情感宣泄。</li>
+<li><strong>特征</strong>：旋律最简单、最抓耳（Catchy），音域最高。歌词通常包含歌名。</li>
+<li><strong>种类</strong>：<ul>
+<li><strong>Melodic Chorus</strong>：靠唱出来的旋律（如周杰伦《晴天》）。</li>
+<li><strong>Rhythmic Chorus</strong>：靠节奏律动（如 Rap 或舞曲）。</li>
+<li><strong>Drop Chorus</strong>：没有人声唱，纯电音/乐器演奏高潮（EDM 常见）。</li>
+</ul>
+</li>
+</ul>
+<h4 id="post-chorus"><strong>Post-Chorus（后副歌）：余韵的“钩子”</strong></h4>
+<ul>
+<li><strong>功能</strong>：在副歌结束后，用一段哼唱（Woah-oh-oh）或乐器 Riff 延续情绪。</li>
+<li><strong>现代意义</strong>：在流媒体时代，这是防止听众在副歌结束后立即切歌的“粘合剂”。</li>
+</ul>
+<h4 id="bridge"><strong>Bridge（桥段）：色彩的“刷新”</strong></h4>
+<ul>
+<li><strong>功能</strong>：打断重复，提供新视角。</li>
+<li><strong>写法 Rule-of-thumb</strong>：<ul>
+<li><strong>换和弦</strong>：如果前面是大调，这里转关系小调。</li>
+<li><strong>换节奏</strong>：半速（Half-time）或切分。</li>
+<li><strong>换乐器</strong>：突然抽空所有乐器，只留人声。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="3-suno">3. 常见曲式模板（含 Suno 应用场景）</h2>
+<h3 id="31-standard-pop">3.1 经典流行式 (Standard Pop)</h3>
+<blockquote>
+<p><strong>结构</strong>：Intro - V1 - Pre - Chorus - V2 - Pre - Chorus - Bridge - Chorus - Outro
+<strong>适用</strong>：情歌、摇滚、叙事性强的歌曲。</p>
+</blockquote>
+<h3 id="32-the-hook-first-strategy">3.2 现代短视频式 (The "Hook First" Strategy)</h3>
+<blockquote>
+<p><strong>结构</strong>：Chorus (Short) - V1 - Pre - Chorus - V2 - Chorus - Outro
+<strong>逻辑</strong>：前 5 秒必须抓住耳朵。先抛出高潮，再讲故事。
+<strong>Suno 操作</strong>：在 Prompt 开头直接写 <code>[Chorus]</code>，或者写一段 <code>[Intro]</code> 但备注 <code>(Melodic Hook)</code>。</p>
+</blockquote>
+<h3 id="33-edmclub-build-drop">3.3 EDM/Club 式 (Build &amp; Drop)</h3>
+<blockquote>
+<p><strong>结构</strong>：Intro - Breakdown (V) - Build-up - Drop - Breakdown - Build-up - Drop - Outro
+<strong>逻辑</strong>：不强调旋律线，强调能量的堆积（Build-up）和释放（Drop）。
+<strong>Suno 操作</strong>：必须使用 <code>[Build-up]</code> 和 <code>[Drop]</code> 标签，且在 Style 里强调 <code>EDM, House, High Energy</code>。</p>
+</blockquote>
+<h3 id="34-aaa-strophic">3.4 嘻哈/民谣式 (AAA / Strophic)</h3>
+<blockquote>
+<p><strong>结构</strong>：V1 - Refrain - V2 - Refrain - V3 - Refrain
+<strong>逻辑</strong>：没有明显的副歌，只有每段结尾的一两句重复（Refrain）。靠歌词内容的推进来吸引人。</p>
+</blockquote>
+<hr />
+<h2 id="4-suno">4. Suno 专栏：结构控制的“黑魔法”</h2>
+<p>在 Suno (v3/v3.5) 中，结构控制是最大的痛点。AI 经常会无视结构，或者把 Verse 唱成 Chorus。以下是高阶控制方案。</p>
+<h3 id="41-metatags">4.1 元标签 (Metatags) 完整字典</h3>
+<p>请将这些标签放入歌词框的 <code>[]</code> 中。</p>
+<p>| 标签类别 | 常用 Tag | 作用说明 |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">标签类别</th>
+<th style="text-align: left;">常用 Tag</th>
+<th style="text-align: left;">作用说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>结构类</strong></td>
+<td style="text-align: left;"><code>[Intro]</code></td>
+<td style="text-align: left;">前奏（通是纯音乐）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Verse]</code></td>
+<td style="text-align: left;">主歌（叙事，低能量）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Pre-Chorus]</code></td>
+<td style="text-align: left;">预副歌（能量爬坡）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Chorus]</code></td>
+<td style="text-align: left;">副歌（高能量，核心）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Bridge]</code></td>
+<td style="text-align: left;">桥段（变化，转折）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Interlude]</code></td>
+<td style="text-align: left;">间奏（纯音乐过渡）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Outro]</code></td>
+<td style="text-align: left;">结尾</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Hook]</code></td>
+<td style="text-align: left;">钩子（最洗脑的一句）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Drop]</code></td>
+<td style="text-align: left;">电子乐高潮（通常无歌词或少歌词）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>演奏指示类</strong></td>
+<td style="text-align: left;"><code>(Instrumental)</code></td>
+<td style="text-align: left;">强制纯音乐</td>
+</tr>
+<tr>
+<td style="text-align: left;">(圆括号)</td>
+<td style="text-align: left;"><code>(Guitar Solo)</code></td>
+<td style="text-align: left;">吉他独奏（放在 Interlude 或 Bridge）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>(Drum Fill)</code></td>
+<td style="text-align: left;">鼓加花（放在段落连接处）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>(Silence)</code></td>
+<td style="text-align: left;">突然静止（这种留白很有冲击力）</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>(Spoken)</code></td>
+<td style="text-align: left;">念白/独白</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>能量类</strong></td>
+<td style="text-align: left;"><code>[Power Chorus]</code></td>
+<td style="text-align: left;">爆发力极强的副歌</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Quiet Verse]</code></td>
+<td style="text-align: left;">安静的主歌</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>[Build Up]</code></td>
+<td style="text-align: left;">逐渐加强</td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-ai">4.2 强制 AI 听话的“排版工程学”</h3>
+<p>Suno 实际上是根据<strong>文本的视觉结构</strong>来推断音乐结构的。</p>
+<p><strong>技巧 1：段落隔离法</strong>
+不要把歌词堆在一起。每个段落之间至少空一行。</p>
+<div class="codehilite"><pre><span></span><code>[Verse 1]
+Line 1
+Line 2
+
+[Pre-Chorus]
+Line 3
+Line 4
+
+[Chorus]
+Line 5
+Line 6
+</code></pre></div>
+
+<p><strong>技巧 2：重复即强调</strong>
+如果你想让 AI 在副歌重复某一句，<strong>不要只写一次</strong>。显式地写出来，甚至用大写。</p>
+<div class="codehilite"><pre><span></span><code>[Chorus]
+I will never let you go
+I WILL NEVER LET YOU GO!
+(Never let you go...)
+</code></pre></div>
+
+<p><strong>技巧 3：拼接工作流 (The Extension Workflow)</strong>
+<strong>这是 Suno 创作最核心的 Rule-of-thumb</strong>：不要试图一次生成整首歌。</p>
+<ol>
+<li><strong>第一步</strong>：只生成 <code>Intro + Verse 1 + Pre + Chorus 1</code>。生成直到你满意为止。</li>
+<li><strong>第二步</strong>：在满意的片段上点击 <strong>Extend</strong>。</li>
+<li><strong>第三步</strong>：在 Extension 的 prompt 里，清除之前的词，填入 <code>Verse 2 + Chorus 2</code>。</li>
+<li><strong>第四步</strong>：再次 Extend，填入 <code>Bridge + Chorus 3 + Outro</code>。
+<em>理由：AI 的“上下文窗口”有限，分段生成能保证每一段的结构都清晰，且你可以控制 Verse 2 不会和 Verse 1 听起来完全一样。</em></li>
+</ol>
+<h3 id="43-troubleshooting">4.3 常见故障排除 (Troubleshooting)</h3>
+<ul>
+<li><strong>故障：AI 直接略过了 Intro，一上来就唱。</strong><ul>
+<li><em>解法</em>：在 <code>[Intro]</code> 下面手动写一句无意义的器乐提示，如 <code>(Guitar strumming...)</code>，或者确保 Style 栏里有 <code>Long Intro</code>。</li>
+</ul>
+</li>
+<li><strong>故障：歌曲在中间莫名其妙结束。</strong><ul>
+<li><em>解法</em>：检查是否到了 2 分钟或 4 分钟的时长限制。如果没有，尝试在歌词最后加 <code>[Interlude]</code> 强行撑开时间。</li>
+</ul>
+</li>
+<li><strong>故障：Verse 和 Chorus 听起来没区别。</strong><ul>
+<li><em>解法</em>：在 <code>[Chorus]</code> 标签旁加形容词 <code>[Anthemic Chorus]</code>，或者在 Chorus 第一句前加 <code>(Explosion)</code> <code>(Crash)</code>。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="5">5. 本章小结</h2>
+<ol>
+<li><strong>结构服务于能量</strong>：所有的结构设计（Pre-Chorus, Bridge）都是为了管理听众的兴奋度。</li>
+<li><strong>对比产生美</strong>：Verse 要窄/低/平，Chorus 才能显出宽/高/炸。没有低谷就没有高潮。</li>
+<li><strong>Suno 需要明确指令</strong>：不要指望 AI 猜透你的心思。用 <code>[]</code> 标明结构，用 <code>()</code> 标明演奏法，用 <strong>Extension 分段生成法</strong> 保证质量。</li>
+<li><strong>打破规则</strong>：一旦你掌握了标准结构，就可以尝试打破它（比如 30 秒短歌结构）。</li>
+</ol>
+<hr />
+<h2 id="6">6. 练习题</h2>
+<h3 id="_1">基础题（熟悉材料）</h3>
+<h4 id="1mapping">练习 1：结构听写（Mapping）</h4>
+<p>选择一首 Billboard Hot 100 榜单上的歌，画出它的结构图，并回答：</p>
+<ol>
+<li>Verse 1 和 Verse 2 的时长是否一样？</li>
+<li>Chorus 重复了多少次？</li>
+<li>Bridge 发生了什么变化（乐器/节奏/调性）？</li>
+</ol>
+<details>
+<summary><strong>提示与参考</strong></summary>
+<blockquote>
+<p><strong>提示</strong>：你会发现现代流行歌 Verse 2 通常比 Verse 1 短（由 16 小节缩减为 8 小节），为了更快进入第二次副歌。</p>
+</blockquote>
+</details>
+<h4 id="2suno">练习 2：Suno 标签填空</h4>
+<p>请为以下歌词填入正确的 Suno 结构标签，目的是制作一首层层递进的摇滚乐。</p>
+<div class="codehilite"><pre><span></span><code>(1. _______)
+(Drum beat starts, slow bass)
+
+我站在废墟之上
+看着远方的光
+(2. _______)
+心跳开始加速
+不能再等待
+(3. _______)
+(Full Band, Distortion)
+我们要冲破这黑暗
+直到看见黎明
+</code></pre></div>
+
+<details>
+<summary><strong>参考答案</strong></summary>
+<blockquote>
+<ol>
+<li><code>[Intro]</code></li>
+<li><code>[Pre-Chorus]</code> (或 <code>[Build Up]</code>)</li>
+<li><code>[Chorus]</code> (或 <code>[Power Chorus]</code>)</li>
+</ol>
+</blockquote>
+</details>
+<hr />
+<h3 id="_2">挑战题（深入思考与实战）</h3>
+<h4 id="3bridge">练习 3：Bridge 的三种写法（实战写作）</h4>
+<p>为这首名为《时光机》的歌（主歌副歌是大调，中速）写三个不同方向的 Bridge <strong>描述</strong>（如果是作曲/Suno 用户，请直接生成）。</p>
+<ul>
+<li><strong>方向 A</strong>：旋律线变化（Melodic Shift）</li>
+<li><strong>方向 B</strong>：节奏阻滞（Rhythmic Breakdown）</li>
+<li><strong>方向 C</strong>：调性反差（Tonal Contrast）</li>
+</ul>
+<details>
+<summary><strong>参考答案</strong></summary>
+<blockquote>
+<p><strong>方向 A (旋律线)</strong>：音域推得比副歌更高，长线条，甚至加入假声，歌词情感最浓烈。
+<strong>方向 B (节奏阻滞)</strong>：鼓组停掉，只保留钢琴柱式和弦，人声变成半念半唱（Rap-like），然后在最后 2 小节鼓组滚奏（Roll推向最后副歌。
+<strong>方向 C (调性反差)</strong>：转到关系小调。比如原曲是 C 大调，Bridge 突然转入 Am，情绪变得忧伤、反思，制造阴暗面，然后再转回 C 大调进副歌，显得更加光明。</p>
+</blockquote>
+</details>
+<h4 id="4suno-frankenstein">练习 4：Suno "Frankenstein"（缝合怪）挑战</h4>
+<p><strong>目标</strong>：使用 Suno 的 <strong>Extend</strong> 功能，拼接出一首结构严谨的歌。
+<strong>步骤</strong>：</p>
+<ol>
+<li>生成一段完美的 Intro + Verse 1。</li>
+<li>Extend，接上 Pre-Chorus + Chorus。</li>
+<li>Extend，接上 Verse 2（要求：提示词加入 <code>(Bass only)</code> 让这一段编曲变空）。</li>
+<li>Extend，接上 Bridge（要求：<code>[Bridge]</code> <code>(Half-time)</code> 变成半速）。</li>
+<li>Extend，接上 Final Chorus。
+<strong>提交物</strong>：最终完整的音频链接（或自我评估：连接处是否自然？结构是否清晰？）</li>
+</ol>
+<details>
+<summary><strong>提示 (Hint)</strong></summary>
+<blockquote>
+<p><strong>连接处技巧</strong>：在 Extend 时，将 <code>Extend from</code> 的时间点选在上一段音频波形稍微有一点点余音但鼓点完整结束的地方。不要切在人声半截。</p>
+</blockquote>
+</details>
+<hr />
+<h2 id="7-gotchas">7. 常见陷阱与错误 (Gotchas)</h2>
+<h3 id="1suno-chorus">陷阱 1：Suno 的 "Chorus 疲劳"</h3>
+<ul>
+<li><strong>现象</strong>：AI 觉得你的副歌很好听，于是在结尾自动重复了 4 遍，导致歌曲从 3 分钟拖到 5 分钟，令人厌烦。</li>
+<li><strong>调试</strong>：在 <code>[Outro]</code> 标签前，显式控制 Chorus 的次数。或者使用 <code>[Fade Out]</code> 标签强制淡出。在 Extend 模式下，你可以手动切掉多余的重复，只生成结尾。</li>
+</ul>
+<h3 id="2bridge-verse">陷阱 2：Bridge 没变化，像第三段 Verse</h3>
+<ul>
+<li><strong>原因</strong>：和弦走向和律动没有改变。</li>
+<li><strong>调试</strong>：<ul>
+<li><strong>作曲时</strong>：强制自己改变和弦的起始音。如果 Verse 是 C 和弦开始，Bridge 试试从 F 或 Em 开始。</li>
+<li><strong>Suno 中</strong>：在 <code>[Bridge]</code> 标签下加入 <code>(New Chord Progression)</code> 或 <code>(Key Change)</code> 虽不总是有效，但值得一试。更有效的是改变乐器密度，如 <code>(Stripped back, Piano only)</code>。</li>
+</ul>
+</li>
+</ul>
+<h3 id="3pre-chorus">陷阱 3：Pre-Chorus 能量过高</h3>
+<ul>
+<li><strong>现象</strong>：Pre-Chorus 已经把音高顶到了极限，导致进 Chorus 时无法再推高，听感上反而“掉”下去了。</li>
+<li><strong>Rule-of-thumb</strong>：<strong>留一手</strong>。Pre-Chorus 是蓄力（拉弓），Chorus 是发射（放箭）。蓄力时身体是紧绷的，但不是最舒展的。</li>
+</ul>
+<h3 id="4intro">陷阱 4：Intro 太长</h3>
+<ul>
+<li><strong>现象</strong>：前奏超过 20 秒。</li>
+<li><strong>警告</strong>：除非你是后摇（Post-Rock）或前卫金属，否则在流媒体时代，超过 15 秒的纯音乐前奏是<strong>跳出率（Skip Rate）</strong>最高的杀手。</li>
+<li><strong>建议</strong>：4-8 小节足够。或者像现代热歌一样，用 4 小节的 Hook 旋律直接开场。</li>
+</ul>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter6.html" class="nav-link prev">← 第 6 章：和声与和弦进行（流行可用、易写易改）</a><a href="chapter8.html" class="nav-link next">第 8 章：节奏与 Groove（让歌动起来） →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

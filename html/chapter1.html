@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第 1 章：歌曲创作地图与产出策略</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">歌曲创作全流程中文教程（作词·作曲·后期·Suno 协作版）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 1 章：歌曲创作地图与产出策略</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 3 章：歌词基础（可唱、可记、可复述）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 4 章：歌词进阶（修辞、隐喻、结构设计）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 5 章：旋律创作（从动机到可传唱旋律线）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 6 章：和声与和弦进行（流行可用、易写易改）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 7 章：曲式与结构（让作品成立的骨架）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 8 章：节奏与 Groove（让歌动起来）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 9 章：编曲与配器（层次、空间、情绪推进）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 10 章：Demo 制作与 DAW 工作流 (把想法变成可听)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 11 章：人声、写唱与录音（把歌词变成“唱出来的意思”）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 12 章：混音基础（让所有东西各就各位）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 13 章：母带与交付（响度、格式、上线准备）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 14 章：Suno 入门协作（从提示词到可控产出）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 15 章：Suno 高级玩法（结构化歌词、风格融合与工程化）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第 16 章：版权、署名与职业化（把作品变成资产）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="1">第 1 章：歌曲创作地图与产出策略</h1>
+<h2 id="10">1.0 开篇：在此刻，戴上“产品经理”的帽子</h2>
+<p>音乐创作往往始于感性的冲动（“我好难过，我想写首歌”），但终于理性的工程（“人声在 3kHz 处有点打架，需要侧链压缩”）。</p>
+<p>很多创作者（尤其是新人）容易陷入<strong>“Demo 陷阱”</strong>：打开 DAW（数字音频工作站）或者拿起吉他直接开始“磨”细节，磨了三天发现副歌进不去主歌，或者做完发现这首歌的音域完全不适合自己唱，最后留下硬盘里几百个只有 8 小时的工程文件。</p>
+<p>本章不教你写具体的音符，而是教你<strong>如何规划一首歌的生命周期</strong>。在成为“艺术家”之前，你需要先做这首歌的“产品经理”。无论你是想通过传统方式手写，还是想利用 Suno 辅助生成，清晰的地图是抵达终点的前提。</p>
+<p><strong>本章学习目标：</strong></p>
+<ul>
+<li><strong>定义交付物</strong>：明确一首歌从 Demo 到 Master 的全套资产清单。</li>
+<li><strong>确立路径</strong>：掌握三种主流创作路径 + AI 混合工作流。</li>
+<li><strong>校准方向</strong>：学会像制作人一样拆解“参考曲”（Reference Track）。</li>
+<li><strong>版本控制</strong>：建立职业级的文件命名与迭代规范（摆脱 <code>final_最终_真的不改了.mp3</code>）。</li>
+<li><strong>AI 策略</strong>：理解 Suno 在项目早期的“原型验证”功能。</li>
+</ul>
+<hr />
+<h2 id="11">1.1 一首歌的“洋葱结构”与全套交付物</h2>
+<p>一首完整的商业/准商业作品，不仅仅是“旋律+歌词”。它像洋葱一样分层，每一层都需要被设计。缺少任何一层，作品都会显得单薄或不专业。</p>
+<h3 id="111-the-5-layers">1.1.1 歌曲的五个层级 (The 5 Layers)</h3>
+<div class="codehilite"><pre><span></span><code>       [ 市场层 (Marketing) ] 
+       -&gt; 封面、文案、短视频卡点、受众画像
+
+     [ 听感层 (Sonic/Mix) ] 
+     -&gt; 频响平衡、动态控制、响度(LUFS)、空间感
+
+   [ 编曲层 (Arrangement) ] 
+   -&gt; 乐器选择(Instrumentation)、织体(Texture)、律动(Groove)
+
+ [ 骨架层 (Structure) ] 
+ -&gt; 旋律线(Melody)、和声进行(Harmony)、段落安排(Form)
+
+[ 核心层 (Core Idea) ] 
+-&gt; 歌词(Lyrics)、动机(Motif)、情感内核(Vibe)
+</code></pre></div>
+
+<blockquote>
+<p><strong>Rule of Thumb (经验法则)</strong>：
+<strong>核心层决定上限，听感层决定下限。</strong> 如果核心层（词曲）不好，再好的混音也救不回来（所谓“给屎雕花”）；但如果听感层（混音）太差，听众根本没有耐心去听你的核心层。</p>
+</blockquote>
+<h3 id="112-the-deliverables-checklist">1.1.2 你的交付物清单 (The Deliverables Checklist)</h3>
+<p>当你宣称“我做完了”时，你应该手里握着以下文件：</p>
+<ol>
+<li><strong>词曲谱 (Lead Sheet)</strong>：<ul>
+<li>标准：PDF 格式。包含歌词、主旋律（简谱或五线谱）、和弦标记、BPM、段落标记。</li>
+</ul>
+</li>
+<li><strong>工程文件 (Project File)</strong>：<ul>
+<li>DAW 的原始工程（Logic/Ableton/Cubase 等）或 Suno 的生成链接归档。</li>
+<li><strong>重要</strong>：务必执行“Save as Project with Assets”（收集所有采样到工程包内），防止丢失素材。</li>
+</ul>
+</li>
+<li><strong>分轨文件 (Stems)</strong>：<ul>
+<li>这是给混音师或用于将来重制的最重要资产。</li>
+<li><strong>Dry Stems (干音)</strong>：不带混响、延迟等效果的原始轨道。</li>
+<li><strong>Wet Stems (湿音)</strong>：带有你精心设计的特殊音效的轨道。</li>
+</ul>
+</li>
+<li><strong>最终音频 (Master)</strong>：<ul>
+<li><strong>Streaming Master</strong>：WAV (44.1kHz/16bit 或 24bit)，响度控制在 -14 LUFS 到 -9 LUFS 之间（视流派而定）。</li>
+<li><strong>High-Res Master</strong>：WAV (48kHz/24bit 或更高)，用于存档。</li>
+<li><strong>Listening Copy</strong>：MP3 (320kbps)，用于微信传输。</li>
+</ul>
+</li>
+<li><strong>伴奏 (Instrumental)</strong>：<ul>
+<li>去掉了主唱和和声的版本（KTV 版）。</li>
+</ul>
+</li>
+<li><strong>元数据 (Metadata)</strong>：<ul>
+<li>歌名、ISRC 编码如有）、BPM、调性（Key）、作词/作曲/编曲/混音名单（Credit List）。</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 id="12">1.2 四种创作路径：选择你的武器</h2>
+<p>没有“正确”的顺序，只有“适合当下状态”的顺序。</p>
+<h3 id="a-lyrics-first">A. 先词后曲 (Lyrics First)</h3>
+<ul>
+<li><strong>流程</strong>：写诗/散文 -&gt; 整理韵脚与格律 -&gt; 朗读找重音 -&gt; 谱曲。</li>
+<li><strong>适合</strong>：叙事性强、注重文学性、民谣、音乐剧。</li>
+<li><strong>陷阱</strong>：容易把旋律框死，导致乐句不方正（Odd phrasing）。</li>
+<li><strong>解法</strong>：在谱曲时，开着节拍器（Metronome）朗读歌词，强制把字塞进节奏里。</li>
+</ul>
+<h3 id="b-melodytrack-first-top-lining">B. 先曲后词 (Melody/Track First) - "Top-lining"</h3>
+<ul>
+<li><strong>流程</strong>：编曲 Beat 完成 -&gt; 录制 Gibberish（乱语/哼唱） -&gt; 填词。</li>
+<li><strong>适合</strong>：流行金曲（Pop）、电子舞曲（EDM）、R&amp;B、K-Pop。</li>
+<li><strong>优势</strong>：听感优先，律动极其抓耳。</li>
+<li><strong>陷阱</strong>：为了凑旋律的音节数，填出不知所云的歌词（“堆砌词藻”）。</li>
+</ul>
+<h3 id="c-jamming">C. 同步共创 (Jamming)</h3>
+<ul>
+<li><strong>流程</strong>：抱吉他/钢琴，边弹边哼边吐字。</li>
+<li><strong>适合</strong>：摇滚乐队、唱作人（Singer-Songwriter）。</li>
+<li><strong>优势</strong>：词曲咬合度（Prosody）最高，情绪最自然。</li>
+</ul>
+<h3 id="d-ai-the-centaur-model">D. AI 混合工作流 (The "Centaur" Model)</h3>
+<ul>
+<li><strong>流程</strong>：<ol>
+<li><strong>Idea</strong>：确立一个模糊的主题（如“赛博朋克风格的失恋歌”）。</li>
+<li><strong>Suno Prototype</strong>：输入提示词，生成 4-8 个片段。</li>
+<li><strong>Harvesting (收割)</strong>：发现片段 A 的前奏很棒，片段 B 的副歌旋律很洗脑。</li>
+<li><strong>Re-construction</strong>：在 DAW 中重写/重编，或者提取 AI 的音频切片作为采样。</li>
+</ol>
+</li>
+<li><strong>定位</strong>：Suno 是你的“创意生成器”和“编曲灵感库”，而不是“最终代笔者”。</li>
+</ul>
+<hr />
+<h2 id="13-reference-track">1.3 找准坐标：参考曲 (Reference Track) 深度解析</h2>
+<p>在商业制作中，<strong>没有 Reference 等于裸奔</strong>。
+你需要找 1-3 首参考曲，并进行<strong>外科手术式的拆解</strong>。</p>
+<h3 id="131">1.3.1 拆解维度表</h3>
+<p>| 维度 | 听什么？ | 比如？ |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">维度</th>
+<th style="text-align: left;">听什么？</th>
+<th style="text-align: left;">比如？</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>能量结构</strong></td>
+<td style="text-align: left;">哪一段最响？哪里突然安静？</td>
+<td style="text-align: left;">许多 Pop 歌在副歌前一小节会突然切断所有乐器（Silence）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>配器频段</strong></td>
+<td style="text-align: left;">低音是谁负责？高频是谁？</td>
+<td style="text-align: left;">贝斯是 808 Sub 还是电贝斯？踩镲（Hi-hat）是很亮还是很暗？</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>人声位置</strong></td>
+<td style="text-align: left;">人声在乐队前面还是里面？</td>
+<td style="text-align: left;">贴耳（Dry/Close） vs 空灵（Wet/Distant）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>乐器密度</strong></td>
+<td style="text-align: left;">同时有多少东西在响？</td>
+<td style="text-align: left;">主歌可能只有 2 轨（钢琴+人声），副歌可能叠了 20 轨。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="132">1.3.2 实用操作：工程第一轨</h3>
+<blockquote>
+<p><strong>操作指南</strong>：</p>
+<ol>
+<li>把 Reference Track 拖进 DAW 的<strong>第一轨</strong>。</li>
+<li>将其音量衰减 -6dB 到 -10dB（因为商业成品已经过母带响度极大，直接对比会让你觉得自己的 Demo 又轻又没力）。</li>
+<li>在编曲/混音过程中，每工作 30 分钟，独奏（Solo）参考曲听 30 秒，校准耳朵。</li>
+</ol>
+</blockquote>
+<hr />
+<h2 id="14-demo-mvd">1.4 最小可行 Demo (MVD) 与 周期管理</h2>
+<p>不要试图一次画完《清明上河图》。先画草稿</p>
+<h3 id="141-mvd-minimum-viable-demo">1.4.1 MVD (Minimum Viable Demo) 标准</h3>
+<p>一个合格的 MVD 必须包含：</p>
+<ol>
+<li><strong>完整结构</strong>：从头到尾的长度，即使某些段落只有空白伴奏。</li>
+<li><strong>核心乐器</strong>：一把吉他或一架钢琴。</li>
+<li><strong>Guide Vocal</strong>：一条从头唱到尾的人声（可以是乱语，但旋律要定）。</li>
+<li><strong>目标</strong>：<strong>验证这首歌是否“顺畅”。</strong> 如果在 MVD 阶段不好听，加了 100 个音色也救不回来。</li>
+</ol>
+<h3 id="142">1.4.2 各种版本的命名规范（防止版本灾难）</h3>
+<p>请严格遵守以下命名格式，你会感谢自己的。</p>
+<p>格式：<code>歌名_BPM_Key_日期_版本号_备注.格式</code></p>
+<ul>
+<li><strong>v0.x (草稿期)</strong>：</li>
+<li><code>Galaxy_128bpm_Cm_231001_v0.1_Idea.m4a</code> (手机录音)</li>
+<li><code>Galaxy_128bpm_Cm_231002_v0.5_SunoGen.mp3</code> (Suno生成的小样)</li>
+<li><strong>v1.x (编曲期)</strong>：</li>
+<li><code>Galaxy_128bpm_Cm_231005_v1.0_Arrangement.logicx</code> (工程文件)</li>
+<li><code>Galaxy_128bpm_Cm_231006_v1.2_AddDrums.mp3</code> (导出试听)</li>
+<li><strong>v2.x (混音期)</strong>：</li>
+<li><code>Galaxy_128bpm_Cm_231010_v2.0_Mix_NoVocal.wav</code> (奏)</li>
+<li><code>Galaxy_128bpm_Cm_231012_v2.5_Mix_Rev3.wav</code> (第三次修改)</li>
+<li><strong>Final (交付期)</strong>：</li>
+<li><code>Galaxy_Master_441_16bit_231020.wav</code> (只有确认发行才写 Master)</li>
+</ul>
+<hr />
+<h2 id="15-suno">1.5 Suno 专栏：项目启动期的“原型黑客”</h2>
+<p>Suno v3.5/v4 的最佳用途是<strong>快速验证风格</strong>和<strong>突破创作瓶颈</strong>。</p>
+<h3 id="151-suno-style-probe">1.5.1 用 Suno 做“风格探针” (Style Probe)</h3>
+<p>当你有一个歌词想法，但不确定它适合什么风格时：</p>
+<ul>
+<li><strong>Step 1</strong>：把你的歌词（或一段核心词）放入 Custom Mode。</li>
+<li><strong>Step 2</strong>：准备 3 组截然不同的 Prompt。</li>
+<li><strong>Prompt A (安全牌)</strong>: <code>Acoustic Pop, Ballad, Piano, Emotional, Slow tempo</code></li>
+<li><strong>Prompt B (动感牌)</strong>: <code>Synthwave, Retro 80s, Upbeat, Driving Bass, Male Vocals</code></li>
+<li><strong>Prompt C (反差牌)</strong>: <code>Bossanova, Jazz fusion, Relaxing, Soft female voice</code></li>
+<li><strong>Step 3</strong>：生成并聆听。注意<strong>歌词的咬字韵律</strong>在不同风格下是如何变化的。这会反过来指导你去修改歌词。</li>
+</ul>
+<h3 id="152-prompt-structure-tags">1.5.2 结构化 Prompt (Structure Tags)</h3>
+<p>在生成 MVD 时，尝试用元标签控制 Suno 的结构，使其接近人类创作逻辑：</p>
+<div class="codehilite"><pre><span></span><code>[Intro]
+(Soft piano arpeggio)
+(Atmospheric pads)
+
+[Verse 1]
+这里填主歌歌词...
+
+[Pre-Chorus]
+(Building up tension)
+这里填预副歌...
+
+[Chorus]
+(Explosion of energy)
+(Heavy Drums)
+这里填副歌核心...
+</code></pre></div>
+
+<blockquote>
+<p><strong>提示</strong>：括号内的乐器描述 <code>(Soft piano)</code> 并不总是被唱出来，它们是给 AI 的“编曲指令”。</p>
+</blockquote>
+<hr />
+<h2 id="16">1.6 本章小结</h2>
+<ol>
+<li><strong>产品思维</strong>：先定义你要做什么（Demo 还是 发行级单曲），再动手。</li>
+<li><strong>资产管理</strong>：分轨（Stems）和工程文件比导出的 MP3 更值钱。</li>
+<li><strong>对齐标准</strong>：找 Reference Track，把它放在工程第一轨。</li>
+<li><strong>AI 辅助</strong>：用 Suno 快速试错风格，用 DAW 精细打磨作品。</li>
+</ol>
+<hr />
+<h2 id="17-gotchas">1.7 常见陷阱与错误 (Gotchas)</h2>
+<p>| 陷阱 (The Trap) | 典型症状 | 调试/解法 |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">陷阱 (The Trap)</th>
+<th style="text-align: left;">典型症状</th>
+<th style="text-align: left;">调试/解法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Demo 完美主义</strong></td>
+<td style="text-align: left;">在旋律还没定下来时，花了 3 小时挑选底鼓的采样，或者调压缩器的 Attack 时间。</td>
+<td style="text-align: left;"><strong>“粗糙原则”</strong>。规定 Demo 阶段禁止使用任何第三方插件，只许调音量推子。先写完歌，再修饰声音。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>参考曲贪多</strong></td>
+<td style="text-align: left;">找了 5 首参考曲，A 的鼓 + B 的吉他 + C 的唱法，结果做出来四不像。</td>
+<td style="text-align: left;"><strong>“主次原则”</strong>。只选 1 首作为“核心参考”（结构+音色），另选 1 首作为“氛围参考”。不要超过 2 首。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>文件名地狱</strong></td>
+<td style="text-align: left;">文件夹里有 <code>新歌1.mp3</code>, <code>新歌1_改.mp3</code>, <code>新歌_最终.mp3</code>。</td>
+<td style="text-align: left;"><strong>数字版本系统</strong>。只有交付给发行方/甲方的文件才有资格叫 Final。其余一律叫 v1.x, v2.x。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Suno 依赖症</strong></td>
+<td style="text-align: left;">觉得 AI 生成的某一句特别好，但没法修改其中一个音符，导致卡死。</td>
+<td style="text-align: left;"><strong>切片思维</strong>。把 AI 生成的音频拖入 DAW，切碎它，只用它好听的那一秒，或者用乐器把它扒下来（重录）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>响度焦虑</strong></td>
+<td style="text-align: left;">在编曲阶段就挂 Limit 把音量推得特别大。</td>
+<td style="text-align: left;"><strong>Headroom（动态余量）</strong>。编曲和混音阶段，让总线音量峰值保持在 -6dB 到 -3dB，别让它变红。响度是母带阶段的事。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="18-exercises">1.8 练习题 (Exercises)</h2>
+<h3 id="_1">基础题（熟悉规则）</h3>
+<p><strong>习题 1：文件命名实战</strong></p>
+<details>
+<summary>点击展开题目</summary>
+<p>场景：你今天（2024年5月20日）完成了一首名为《夏日气泡》的歌曲的混音第一版。
+信息：BPM 124，F大调。
+任务：请写出导出 WAV 文件的标准文件名。</p>
+</details>
+<details>
+<summary>参考答案</summary>
+<p><code>夏日气泡_124bpm_F_240520_v2.0_Mix01.wav</code>
+(关键点：歌名、BPM、Key、日期、版本号清楚。混音通常被视为 v2.0 阶段的开始)</p>
+</details>
+<p><strong>习题 2：识别创作模式</strong></p>
+<details>
+<summary>点击展开题目</summary>
+<p>场景：制作人小王先在 Ableton Live 里做了一个 8 小节的 Loop（包含鼓、贝斯、合成器），然后循环播放，邀请歌手在上面即兴哼唱旋律，最后把哼得好的部分挑出来填词。
+问题：这是哪种创作模式？它的最大优点是什么？</p>
+</details>
+<details>
+<summary>参考答案</summary>
+<p>模式：<strong>Top-lining (先曲后词/顶线写作)</strong>。
+优点：旋律与伴奏的律动（Groove）结合得最紧密，听感通常很现代、很抓耳。</p>
+</details>
+<p><strong>习题 3：Suno 风格提示词</strong></p>
+<details>
+<summary>点击展开题目</summary>
+<p>任务：你想做一首“悲伤但有力量”的歌。请为 Suno 写一组风格提示词（Style Prompt），要求避开通用的 "Sad Pop"。
+要求：包含 1 个流派，2 个乐器，1 个情绪形容词。</p>
+</details>
+<details>
+<summary>提示 (Hint)</summary>
+<p>想想 Coldplay 或 Adele 的歌用了什么乐器？</p>
+</details>
+<details>
+<summary>参考答案</summary>
+<p>示例 1: <code>Cinematic Ballad, Orchestral Strings, Grand Piano, Soaring emotional vocals</code>
+示例 2: <code>Alternative Rock, Distorted Guitar, Heavy Drums, Melancholic but powerful</code></p>
+</details>
+<hr />
+<h3 id="_2">挑战题（实战演练）</h3>
+<p><strong>习题 4：Reference Track 逆向工程</strong></p>
+<details>
+<summary>点击展开题目</summary>
+<p><strong>任务</strong>：打开你常用的音乐 App，找一首当下的榜单热歌（如 Taylor Swift, The Weeknd 或华语热歌）。
+<strong>动作</strong>：</p>
+<ol>
+<li>用手机秒表或 Tap Tempo 网站测出它的 BPM。</li>
+<li>听它的第一段副歌（Chorus），列出你听到的最响的 3 个元素。</li>
+<li>听它的前奏（Intro）到主歌（Verse）的衔接，发生了什么变化（乐器减少了？增加了？滤波了？）？</li>
+</ol>
+</details>
+<details>
+<summary>参考答案</summary>
+<p><em>此题无标准答案，旨在训练听感。</em>
+<em>示例分析（The Weeknd - Blinding Lights）：</em></p>
+<ol>
+<li><strong>BPM</strong>: 约 171。</li>
+<li><strong>最响元素</strong>: 底鼓 (Kick)、合成器主旋律 (Synth Lead)、人声。</li>
+<li><strong>衔接变化</strong>: Intro 是满的合成器 riff -&gt; Verse 1 瞬间乐器抽空，只剩下贝斯和鼓，给人声留出巨大空间。</li>
+</ol>
+</details>
+<p><strong>习题 5：Suno "半人马" 演练</strong></p>
+<details>
+<summary>点击展开题目</summary>
+<p><strong>任务</strong>：</p>
+<ol>
+<li>写一段 4 行的歌词（关于“深夜加班”）。</li>
+<li>使用 Suno 生成两个截然不同的版本：
+   - 版本 A：<code>Lofi Hip Hop, Chill, Study beats</code>
+   - 版本 B：<code>Punk Rock, Fast, Aggressive</code></li>
+<li><strong>思考题</strong>：同样的歌词，在这两种风格下，重音（哪个字唱得重）发生了什么变化？这对你修改歌词有什么启发？</li>
+</ol>
+</details>
+<details>
+<summary>提示 (Hint)</summary>
+<p>Lofi 版可能会拖长音，模糊咬字；Punk 版可能会非常短促、切分音很重。这可能意味着 Punk 版需要更短、更脆的词。</p>
+</details>
+<details>
+<summary>参考答案</summary>
+<p><em>开放性答案。核心领悟：不同的曲风需要不同密度的歌词。如果想做摇滚，可能需要删减字数；如果做 R&amp;B，可能需要增加虚词或拖音。</em></p>
+</details>
+<p><strong>习题 6：一页纸“歌曲说明书” (Song Brief)</strong></p>
+<details>
+<summary>点击展开题目</summary>
+<p><strong>这是本章最重要的练习。</strong> 请为你即将创作的下一首歌，填写以下表格（可以手写或打字）。如果你没有想的，就虚构一个项目。</p>
+<p>| 维度 | 内容 |</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">维度</th>
+<th style="text-align: left;">内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>歌名（暂定）</strong></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>一句话梗概 (Logline)</strong></td>
+<td style="text-align: left;">(例：一个失恋的人在便利店买啤酒，假装自己过得很好)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>听众画像</strong></td>
+<td style="text-align: left;">(例：大学生、通勤族)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>核心情绪</strong></td>
+<td style="text-align: left;">(例：遗憾、自嘲)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>参考曲 (Reference)</strong></td>
+<td style="text-align: left;">(例：林宥嘉《浪费》- 参考结构；落日飞车 - 参考音色)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>预计 BPM</strong></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>交付物目标</strong></td>
+<td style="text-align: left;">(仅做 Demo 留念 / 这是一个要发网易云的正式作品)</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>参考答案</summary>
+<p><em>这是一个自我规划工具。在进入第 2 章（作词）之前，请务必手里有这样一张地图。</em></p>
+</details>
+            </article>
+            
+            <nav class="page-nav"><a href="index.html" class="nav-link prev">← 歌曲创作全流程中文教程（作词·作曲·后期·Suno 协作版）</a><a href="chapter2.html" class="nav-link next">第 2 章：主题、叙事与情绪工程（从“想写”到“写什么”） →</a></nav>
+        </main>
+    </div>
+</body>
+</html>
